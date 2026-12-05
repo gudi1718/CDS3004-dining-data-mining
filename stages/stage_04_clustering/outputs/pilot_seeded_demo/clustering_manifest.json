@@ -1,0 +1,190 @@
+{
+  "synthetic": true,
+  "real_data_used": false,
+  "source_rows": 461,
+  "features": [
+    "weekly_budget_hkd",
+    "walk_queue_score",
+    "crowd_transfer_score",
+    "importance_price",
+    "importance_taste",
+    "importance_convenience",
+    "importance_speed",
+    "importance_variety",
+    "importance_ambience",
+    "dining_company"
+  ],
+  "numeric_features": [
+    "weekly_budget_hkd",
+    "walk_queue_score",
+    "crowd_transfer_score",
+    "importance_price",
+    "importance_taste",
+    "importance_convenience",
+    "importance_speed",
+    "importance_variety",
+    "importance_ambience"
+  ],
+  "categorical_features": [
+    "dining_company"
+  ],
+  "log_features": [
+    "weekly_budget_hkd"
+  ],
+  "excluded_features": {
+    "target_or_outcome": [
+      "main_venue",
+      "main_venue_group",
+      "venue_group",
+      "venue_group_binary_futai"
+    ],
+    "post_outcome_or_consequence": [
+      "satisfaction_campus",
+      "satisfaction_futai",
+      "satisfaction_gap_futai_minus_campus",
+      "meal_spend_hkd",
+      "meal_spend_missing",
+      "comment"
+    ],
+    "identifiers_and_timestamps": [
+      "response_id",
+      "source_row_number",
+      "response_timestamp_original",
+      "response_timestamp"
+    ],
+    "order_item_proxies": [
+      "order_rice_plate",
+      "order_two_or_three_dishes",
+      "order_noodles",
+      "order_western_fast_food",
+      "order_dim_sum",
+      "order_light_food",
+      "order_side_dish",
+      "order_cold_drink",
+      "order_free_or_hot_drink"
+    ],
+    "demographics_not_used_for_primary_segmentation": [
+      "year_of_study",
+      "residence"
+    ]
+  },
+  "outcome_used_in_clustering": false,
+  "outcome_used_only_posthoc": true,
+  "random_state": 4004,
+  "selected_method": "K-Means",
+  "selected_k": 3,
+  "ward_selected_k": 3,
+  "dbscan": {
+    "eps": 1.9990512640052625,
+    "min_samples": 10,
+    "eps_quantile": 0.95,
+    "noise_rows": 12
+  },
+  "stability": {
+    "K-Means": {
+      "mean_ari": 0.9993594853731521,
+      "std_ari": 0.0029592437533168324,
+      "min_ari": 0.978418653934588
+    },
+    "Ward": {
+      "mean_ari": 0.9457050586369918,
+      "std_ari": 0.08686025226031999,
+      "min_ari": 0.5569320151080113
+    },
+    "DBSCAN": {
+      "mean_ari": 0.8865243980261913,
+      "std_ari": 0.10067990612523503,
+      "min_ari": 0.5836080111367132
+    }
+  },
+  "method_comparison": [
+    {
+      "method": "K-Means",
+      "k": 3.0,
+      "rows": 461,
+      "evaluated_rows": 461,
+      "noise_rows": 0,
+      "noise_share": 0.0,
+      "n_clusters": 3,
+      "minimum_cluster_share": 0.06941431670281996,
+      "silhouette": 0.34301508102717876,
+      "calinski_harabasz": 147.69374943796885,
+      "davies_bouldin": 1.0467304227720982,
+      "stability_mean_ari": 0.9993594853731521,
+      "stability_std_ari": 0.0029592437533168324,
+      "stability_min_ari": 0.978418653934588,
+      "venue_nmi_posthoc": 0.2710665568391463,
+      "linkage": NaN,
+      "eps": NaN,
+      "min_samples": NaN,
+      "eps_quantile": NaN
+    },
+    {
+      "method": "Ward",
+      "k": 3.0,
+      "rows": 461,
+      "evaluated_rows": 461,
+      "noise_rows": 0,
+      "noise_share": 0.0,
+      "n_clusters": 3,
+      "minimum_cluster_share": 0.06724511930585683,
+      "silhouette": 0.33774381456298525,
+      "calinski_harabasz": 143.3626154653342,
+      "davies_bouldin": 1.026832637449696,
+      "stability_mean_ari": 0.9457050586369918,
+      "stability_std_ari": 0.08686025226031999,
+      "stability_min_ari": 0.5569320151080113,
+      "venue_nmi_posthoc": 0.27791689853543877,
+      "linkage": "ward",
+      "eps": NaN,
+      "min_samples": NaN,
+      "eps_quantile": NaN
+    },
+    {
+      "method": "DBSCAN",
+      "k": NaN,
+      "rows": 461,
+      "evaluated_rows": 449,
+      "noise_rows": 12,
+      "noise_share": 0.026030368763557483,
+      "n_clusters": 3,
+      "minimum_cluster_share": 0.06724511930585683,
+      "silhouette": 0.3607863780236439,
+      "calinski_harabasz": 141.1520473665257,
+      "davies_bouldin": 0.8916921936373156,
+      "stability_mean_ari": 0.8865243980261913,
+      "stability_std_ari": 0.10067990612523503,
+      "stability_min_ari": 0.5836080111367132,
+      "venue_nmi_posthoc": 0.2508588291680353,
+      "linkage": NaN,
+      "eps": 1.9990512640052625,
+      "min_samples": 10.0,
+      "eps_quantile": 0.95
+    }
+  ],
+  "method_agreement": [
+    {
+      "method_a": "K-Means",
+      "method_b": "Ward",
+      "adjusted_rand_index": 0.9670004401348371,
+      "normalized_mutual_info": 0.935156850980242,
+      "noise_handling": "All rows assigned"
+    },
+    {
+      "method_a": "K-Means",
+      "method_b": "DBSCAN",
+      "adjusted_rand_index": 0.7490215318301892,
+      "normalized_mutual_info": 0.6899208202393134,
+      "noise_handling": "DBSCAN noise treated as a separate label"
+    },
+    {
+      "method_a": "Ward",
+      "method_b": "DBSCAN",
+      "adjusted_rand_index": 0.7381819294507199,
+      "normalized_mutual_info": 0.7042261405994555,
+      "noise_handling": "DBSCAN noise treated as a separate label"
+    }
+  ],
+  "generated_at_utc": "2026-11-15T15:55:41.550048+00:00",
+  "warning": "Synthetic demonstration only; not empirical evidence about Lingnan students."
+}

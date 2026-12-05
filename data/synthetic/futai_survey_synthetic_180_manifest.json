@@ -1,0 +1,16 @@
+{
+  "dataset": "futai_survey_synthetic_180.csv",
+  "synthetic": true,
+  "records": 180,
+  "random_seed": 3004,
+  "generated_on": "2026-11-15",
+  "schema_source": "survey_responses.csv",
+  "purpose": "Coding, data-quality testing, exploratory analysis, and method demonstration only.",
+  "warning": "This dataset is artificial. Do not report it as observed student opinion, do not merge it with the real survey, and do not use it as empirical evidence.",
+  "validation": {
+    "records": 180,
+    "fu_tai_records": 117,
+    "campus_records": 63,
+    "optional_comments_blank": 59
+  }
+}

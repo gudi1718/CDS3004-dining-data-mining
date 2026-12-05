@@ -1,0 +1,5 @@
+﻿model,accuracy,precision,sensitivity,f1_score,roc_auc
+selected_decision_tree,0.9347826086956522,0.84375,0.9642857142857143,0.9,0.9868861607142857
+selected_knn,1.0,1.0,1.0,1.0,1.0
+selected_svm,1.0,1.0,1.0,1.0,1.0
+dummy_baseline,0.6956521739130435,0.0,0.0,0.0,0.5

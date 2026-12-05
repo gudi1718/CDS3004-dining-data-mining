@@ -1,0 +1,19 @@
+{
+  "synthetic": true,
+  "real_data_used": false,
+  "raw_synthetic_input": "data\\synthetic\\pilot_seeded_500\\SYNTHETIC_PILOT_SEEDED_500_messy_raw.csv",
+  "raw_synthetic_rows": 518,
+  "analysis_ready_rows": 461,
+  "excluded_rows": 57,
+  "analysis_columns": 47,
+  "detected_issue_rows": 249,
+  "benchmark_metrics": {
+    "injected_defect_checks": 95,
+    "detected_defect_checks": 95,
+    "recall": 1.0,
+    "appended_duplicate_rows": 18,
+    "duplicate_copy_rows_flagged": 18
+  },
+  "generated_at_utc": "2026-11-15T11:04:55.385529+00:00",
+  "raw_real_survey_unchanged": true
+}

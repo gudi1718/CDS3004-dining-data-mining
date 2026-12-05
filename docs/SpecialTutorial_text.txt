@@ -1,0 +1,242 @@
+--- PAGE 1 ---
+LEO Dr David P. Chan Bachelor of Science (Honours) in Data Science Programme
+CDS3004 Data Mining
+Special Tutorial:
+Take-home Assignment, Group Project & AI Agents
+Prof Daoyuan Wu
+Division of Industrial Data Science,
+School of Data Science
+2026/27 Term 1
+CDS3004 Data Mining 1
+
+--- PAGE 2 ---
+Today’s Plan
+Part II: Group Project
+Part I: Take-home Assignment
+• Goal, workflow & deliverables
+• What you need to do
+• What makes a good project
+• Student-ID personalization
+• Team formation & timeline
+• Submission & common mistakes
+Part III: Using AI Agents
+• What an agent can do
+• Human–agent workflow
+• How to document and verify agent use
+CDS3004 Data Mining 2
+
+--- PAGE 3 ---
+PART I: TAKE-HOME ASSIGNMENT
+CDS3004 Data Mining 3
+
+--- PAGE 4 ---
+Individual Take-home Assignment — 15%
+The goal is to apply the data-mining techniques introduced throughout the
+course in a reproducible Python/Colab workflow.
+1. Data Quality & Preprocessing
+2. Similarity & Distance
+https://colab.research.google.com/drive/1aWm8fv
+3. Classification & Model Evaluation
+W4gze2B5m_vGH9cduv8SQ0aDU4?usp=sharing
+4. Clustering
+5. Association Rule Mining
+Some sections use techniques that will be introduced later in the semester —
+you do not need to complete the whole assignment immediately.
+CDS3004 Data Mining 4
+
+--- PAGE 5 ---
+Your Assignment Is Personalized
+Your student ID affects:
+Your 7-digit Student ID
+• customer and transaction data
+↓
+Personalized Dataset • distance measure and customer pair
+↓
+• decision-tree settings
+Personalized Parameters
+↓ • number of clusters 𝐾
+Personalized Answers
+• association-rule settings
+Change ONLY the student_id value in the first code cell.
+CDS3004 Data Mining 5
+
+--- PAGE 6 ---
+How Should You Work on It?
+Now
+↓
+Sections 1–2
+Data preprocessing + distance
+After Classification
+↓
+Section 3
+After Clustering
+↓
+Section 4
+After Association Rule Mining
+↓
+Section 5
+Final check
+↓
+Run All → Export PDF → Submit
+CDS3004 Data Mining 6
+
+--- PAGE 7 ---
+Submission & Common Mistakes
+Some sections use techniques that will be introduced later in the semester —
+you do not need to complete the whole assignment immediately.
+✓ Correct student ID
+✓ Run all cells from top to bottom
+✓ All outputs and plots visible
+✓ No error messages
+✓ Personalization Code shown
+✓ Dataset Fingerprint shown
+✓ Submit both .ipynb and PDF
+CDS3004 Data Mining 7
+
+--- PAGE 8 ---
+PART II: GROUP PROJECT
+CDS3004 Data Mining 8
+
+--- PAGE 9 ---
+Group Project: Agent-Assisted Data Mining Project
+• Workflow: • Group size:
+Ø To keep the number of groups consistent
+1. Identify an interesting real-world problem
+across the two sessions:
+2. Obtain / prepare / generate appropriate data
+Ø CRN 234: teams of 3–5 students
+3. Apply appropriate data-mining techniques
+Ø CRN 235: teams of 2–3 students, normally
+4. Evaluate the results
+5. Visualize and interpret the findings
+To balance different group size, we use GitHub
+6. Communicate what you learned commits and Agent trajectories to roughly
+determine each student’s workload; see P15.
+CDS3004 Data Mining 9
+
+--- PAGE 10 ---
+What Could Be a Good Project?
+Business Campus
+• Customer segmentation • Student activities
+• Purchase behaviour • Course / facility usage
+• Churn / customer value • Survey or event data
+Society Digital
+• Public transport patterns • App reviews
+• Housing / neighbourhood data • Online content
+• Social or public-service data • Game / platform behaviour
+A good project = interesting question + usable data + appropriate analysis
+Do not limit yourself to these examples — impress me!
+CDS3004 Data Mining 10
+
+--- PAGE 11 ---
+What Is NOT a Strong Project?
+Weak Stronger
+• “We identified a meaningful
+• “We downloaded a dataset and
+question.”
+ran K-means.”
+• “We explained why the data and
+• “We asked ChatGPT to build a
+method fit the question.”
+classifier.”
+• “We evaluated and interpreted the
+results.”
+• “We tried five algorithms and
+• “We checked whether the agent-
+reported accuracy.”
+generated analysis was valid.”
+The project is about data-mining reasoning, not just running code.
+CDS3004 Data Mining 11
+
+--- PAGE 12 ---
+Timeline
+• Week 6 — Group formation due at 23:59 on 11 Oct 2026 (next Sunday)
+– Session 1:
+https://docs.google.com/spreadsheets/d/14eUo_DtNIn9rqS1i1Im_lSnYpjwyalya6oLWtlGXK-w/edit?usp=sharing
+– Session 2:
+https://docs.google.com/spreadsheets/d/1VqWTwOtbwq_-Gg5ozV-kLBbPy37MveOTH5GMoM6edfw/edit?usp=sharing
+• Weeks 6–11 — Develop project
+• Weeks 12–13 — Group presentations (a due for submitting PPT will be announced later)
+– Order: smaller groups will present later; for the same group size: lucky draw
+• Week 14 — Project materials (code, report, etc.) due on 23:59 on 6 Dec 2026
+CDS3004 Data Mining 12
+
+--- PAGE 13 ---
+Rubric for Presentation (8%, mainly 1% for each item)
+2%
+CDS3004 Data Mining 13
+
+--- PAGE 14 ---
+Rubric for the Project Itself (22%, roughly 2% for each item)
+Project is based on
+your Presentation,
+Code (on GitHub),
+Report, and Agent
+Trajectories.
+CDS3004 Data Mining 14
+
+--- PAGE 15 ---
+What Will You Need to Submit?
+Submit one ZIP file containing:
+• README file, which includes a GitHub repo URL (e.g., )
+https://github.com/AIS2Lab/MCPSecBench
+– Make sure this GitHub repo is public so that I can access it.
+• Folder of the downloaded Project code from your team’s GitHub
+• Project report: PDF only (no Word file); please also list each member’s contributions
+• Agent-use trajectories: each one’s agent-use history (e.g., )
+https://chatgpt.com/s/cx_6abe4cb9b8188191abcf1e78d5c4b467
+CDS3004 Data Mining 15
+
+--- PAGE 16 ---
+PART III: USING AI AGENTS
+CDS3004 Data Mining 16
+
+--- PAGE 17 ---
+AI Agent ≈ Agent Harness + LLM Model + Tools / Environment
+Harness:
+• Microsoft Copilot ( )
+included in VS Code, which also contains other harness
+• DeepSeek Harness
+• Claude Code
+• OpenAI Codex
+LLM Model:
+• Copilot’s own model (free for Education: https://github.com/education/students )
+• DeepSeek-V4-Flash or Pro
+• Claude Sonnet/Opus/Fable
+We try to provide you a free Agent Platform access, but it
+• GPT-5.6/GPT-6 Astra/GPT-6.1 Sol is still pending on UGC. (will update you later)
+CDS3004 Data Mining 17
+
+--- PAGE 18 ---
+My Typical Working Environment (Strongly Recommend VS Code)
+CDS3004 Data Mining 18
+
+--- PAGE 19 ---
+A Good Human–Agent Workflow
+• Use the agent to accelerate the workflow, not to replace your judgment.
+Human defines the problem
+↓
+Agent proposes a plan
+↓
+Human reviews the plan
+↓
+Agent implements / analyzes
+↓
+Human verifies outputs
+↓
+Revise and repeat
+CDS3004 Data Mining 19
+
+--- PAGE 20 ---
+Example: Asking an Agent Well
+Weak prompt:
+• “Analyze this dataset and do my data mining project.”
+Better prompt:
+• “We want to understand whether customers show distinct purchasing patterns. First
+inspect the dataset and identify data-quality issues. Do not modify the data yet.
+Propose 2–3 suitable analysis approaches, explain why each fits the question, and
+identify what assumptions we should check.”
+Further prompt:
+• “We decided to use K-means. Before coding, identify which variables should be
+included, whether scaling is needed, and how we should evaluate the clustering.”
+CDS3004 Data Mining 20

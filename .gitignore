@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+/work/
+/tmp/
+/output/
+/outputs/
+/archive/
+/.chart-data-*/
+/stages/stage_07_final_report_submission/outputs/
+*.docx
+*.pptx
+.DS_Store

@@ -1,0 +1,68 @@
+{
+  "synthetic": true,
+  "real_data_used": false,
+  "source_cleaned_rows": 461,
+  "input": "C:\\Users\\Administrator\\Desktop\\data mining\\stages\\stage_01_data_quality_preprocessing\\outputs\\pilot_seeded_demo\\SYNTHETIC_500_analysis_ready.csv",
+  "method": "Gower distance",
+  "primary_group_weights": {
+    "motivation": 0.35,
+    "time_price": 0.25,
+    "context": 0.2,
+    "behaviour": 0.2
+  },
+  "feature_count": 26,
+  "scenarios": [
+    "primary",
+    "equal",
+    "without_crowd_transfer"
+  ],
+  "outcome_used_in_distance": false,
+  "outcome_used_for_post_hoc_descriptive_evaluation": true,
+  "k": 10,
+  "metrics": {
+    "primary": {
+      "records": 461,
+      "campus_records": 140,
+      "futai_records": 321,
+      "mean_within_group_distance": 0.33919820058686884,
+      "mean_between_group_distance": 0.39031509474656284,
+      "between_minus_within": 0.051116894159694004,
+      "between_to_within_ratio": 1.1506991902411432,
+      "precomputed_silhouette": 0.11420187340448001,
+      "nearest_neighbor_same_group_rate": 1.0,
+      "knn10_same_group_rate": 0.9989154013015185,
+      "random_same_group_probability": 0.5770770888523957,
+      "knn10_lift_over_random": 0.42183831244912273
+    },
+    "equal": {
+      "records": 461,
+      "campus_records": 140,
+      "futai_records": 321,
+      "mean_within_group_distance": 0.34628710739448043,
+      "mean_between_group_distance": 0.40768038715522714,
+      "between_minus_within": 0.06139327976074671,
+      "between_to_within_ratio": 1.1772901111527934,
+      "precomputed_silhouette": 0.1414858430357562,
+      "nearest_neighbor_same_group_rate": 0.9978308026030369,
+      "knn10_same_group_rate": 0.9976138828633405,
+      "random_same_group_probability": 0.5770770888523957,
+      "knn10_lift_over_random": 0.4205367940109448
+    },
+    "without_crowd_transfer": {
+      "records": 461,
+      "campus_records": 140,
+      "futai_records": 321,
+      "mean_within_group_distance": 0.33056855204013197,
+      "mean_between_group_distance": 0.3855130684534232,
+      "between_minus_within": 0.05494451641329123,
+      "between_to_within_ratio": 1.1662121701359567,
+      "precomputed_silhouette": 0.12239626028740835,
+      "nearest_neighbor_same_group_rate": 0.9978308026030369,
+      "knn10_same_group_rate": 0.9989154013015185,
+      "random_same_group_probability": 0.5770770888523957,
+      "knn10_lift_over_random": 0.42183831244912273
+    }
+  },
+  "generated_at_utc": "2026-11-15T11:50:58.914594+00:00",
+  "warning": "Simulation profiles only; not empirical evidence about Lingnan students."
+}

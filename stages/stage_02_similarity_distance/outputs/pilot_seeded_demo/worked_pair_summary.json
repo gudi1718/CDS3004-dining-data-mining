@@ -1,0 +1,13 @@
+{
+  "query_response_id": "R001",
+  "query_row_position_one_based": 1,
+  "query_venue_group": "Fu Tai",
+  "nearest_neighbor_response_id": "R014",
+  "nearest_neighbor_row_position_one_based": 13,
+  "nearest_neighbor_venue_group": "Fu Tai",
+  "same_venue_group": true,
+  "gower_distance": 0.014722029616033758,
+  "raw_euclidean_numeric_distance": 5.0990195135927845,
+  "standardized_euclidean_numeric_distance": 1.1782881905051945,
+  "raw_to_standardized_ratio": 4.327480793477668
+}

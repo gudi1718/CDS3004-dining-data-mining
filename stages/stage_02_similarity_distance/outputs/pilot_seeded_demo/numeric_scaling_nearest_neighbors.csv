@@ -1,0 +1,5 @@
+﻿query_response_id,query_zero_based_row,scaling,metric,nearest_response_id,nearest_zero_based_row,nearest_distance,query_venue_group,nearest_venue_group,changed_from_raw_euclidean
+R001,0,raw,euclidean,R390,366,1.7320508075688772,Fu Tai,Fu Tai,False
+R001,0,raw,manhattan,R390,366,3.0,Fu Tai,Fu Tai,False
+R001,0,standardized,euclidean,R135,126,0.9796562696040684,Fu Tai,Fu Tai,True
+R001,0,standardized,manhattan,R135,126,1.0411137346896928,Fu Tai,Fu Tai,True

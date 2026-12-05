@@ -1,0 +1,4 @@
+﻿model_family,selected_model,positive_class,criterion,max_depth,k,metric,kernel,C,gamma,cv_accuracy_mean,cv_precision_mean,cv_sensitivity_mean,cv_f1_mean,cv_roc_auc_mean,test_accuracy,test_precision,test_sensitivity,test_f1,test_roc_auc
+decision_tree,selected_decision_tree,Campus,entropy,4.0,,,,,,0.932210292484265,0.8618915239350022,0.9284584980237154,0.8933359683794466,0.9331401015863932,0.9347826086956522,0.84375,0.9642857142857143,0.9,0.9868861607142857
+knn,selected_knn,Campus,,,3.0,euclidean,,,,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+svm,selected_svm,Campus,,,,,rbf,1.0,scale,0.9972972972972972,0.9913043478260869,1.0,0.9955555555555555,1.0,1.0,1.0,1.0,1.0,1.0

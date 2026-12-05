@@ -1,0 +1,42 @@
+{
+  "selected_decision_tree": {
+    "pred_campus": {
+      "true_campus": 27,
+      "true_futai": 5
+    },
+    "pred_futai": {
+      "true_campus": 1,
+      "true_futai": 59
+    }
+  },
+  "selected_knn": {
+    "pred_campus": {
+      "true_campus": 28,
+      "true_futai": 0
+    },
+    "pred_futai": {
+      "true_campus": 0,
+      "true_futai": 64
+    }
+  },
+  "selected_svm": {
+    "pred_campus": {
+      "true_campus": 28,
+      "true_futai": 0
+    },
+    "pred_futai": {
+      "true_campus": 0,
+      "true_futai": 64
+    }
+  },
+  "dummy_baseline": {
+    "pred_campus": {
+      "true_campus": 0,
+      "true_futai": 0
+    },
+    "pred_futai": {
+      "true_campus": 28,
+      "true_futai": 64
+    }
+  }
+}

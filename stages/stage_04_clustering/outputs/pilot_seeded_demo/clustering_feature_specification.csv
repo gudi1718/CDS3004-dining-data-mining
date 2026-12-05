@@ -1,0 +1,11 @@
+﻿feature,source_column,transformation,used_for_clustering
+weekly_budget_hkd,weekly_budget_hkd,log1p then median imputation and standardization,True
+walk_queue_score,walk_queue_score,median imputation and standardization,True
+crowd_transfer_score,crowd_transfer_score,median imputation and standardization,True
+importance_price,importance_price,median imputation and standardization,True
+importance_taste,importance_taste,median imputation and standardization,True
+importance_convenience,importance_convenience,median imputation and standardization,True
+importance_speed,importance_speed,median imputation and standardization,True
+importance_variety,importance_variety,median imputation and standardization,True
+importance_ambience,importance_ambience,median imputation and standardization,True
+dining_company,dining_company,most-frequent imputation and one-hot encoding,True

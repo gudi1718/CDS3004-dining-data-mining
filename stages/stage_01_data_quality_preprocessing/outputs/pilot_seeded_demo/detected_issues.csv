@@ -1,0 +1,250 @@
+﻿response_id,source_data_row,field,issue_type,current_value,message
+R002,2,meal_spend_hkd,spend_over_budget,75,Reported meal spend exceeds the reported weekly budget.
+R004,4,weekly_budget_hkd,zero_budget,0,Weekly budget is zero; confirm whether this means no fixed budget or an error.
+R007,7,year_of_study,missing_required,,A required survey answer is blank.
+R014,14,record_level,duplicate_timestamp,2026年9月17日 下午08:46:43,Timestamp appears more than once.
+R015,15,record_level,duplicate_timestamp,2026年9月17日 下午08:46:43,Timestamp appears more than once.
+R019,19,order_items,q10_item_count,"碟頭飯 / 燒味飯, 湯粉麵 / 米線, 漢堡 / 炸雞 / 西式快餐, 加配小食（如薯條、雞翼、油菜）, 熱飲 / 例湯 / 免費水（唔額外加錢買飲品）",Q10 contains 5 items instead of the requested 2-4.
+R031,31,order_items,q10_item_count,"碟頭飯 / 燒味飯, 湯粉麵 / 米線, 加配小食（如薯條、雞翼、油菜）, 凍飲（加錢轉凍飲 / 汽水 / 咖啡）, 熱飲 / 例湯 / 免費水（唔額外加錢買飲品）",Q10 contains 5 items instead of the requested 2-4.
+R033,33,crowd_transfer,invalid_ordinal,Sometimes,Value is not one of the expected questionnaire labels.
+R037,37,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R037,37,crowd_transfer,missing_required,,A required survey answer is blank.
+R050,50,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R068,68,importance_convenience,invalid_likert,0,Likert value is not an integer from 1 to 5.
+R077,77,crowd_transfer,missing_required,,A required survey answer is blank.
+R082,82,order_items,q10_item_count,加配小食（如薯條、雞翼、油菜）,Q10 contains 1 items instead of the requested 2-4.
+R098,98,meal_spend_hkd,spend_over_budget,86,Reported meal spend exceeds the reported weekly budget.
+R102,102,importance_taste,invalid_likert,N/A,Likert value is not an integer from 1 to 5.
+R109,109,meal_spend_hkd,negative_numeric,-33,Value is negative.
+R118,118,weekly_budget_hkd,zero_budget,0,Weekly budget is zero; confirm whether this means no fixed budget or an error.
+R121,121,meal_spend_hkd,spend_over_budget,79,Reported meal spend exceeds the reported weekly budget.
+R125,125,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R132,132,weekly_budget_hkd,zero_budget,0,Weekly budget is zero; confirm whether this means no fixed budget or an error.
+R134,134,weekly_budget_hkd,invalid_numeric,N/A,Value cannot be parsed as a number.
+R135,135,order_items,q10_item_count,"湯粉麵 / 米線, 漢堡 / 炸雞 / 西式快餐, 中式點心 / 小菜（飲茶）, 三文治 / 沙律 / 輕食, 加配小食（如薯條、雞翼、油菜）",Q10 contains 5 items instead of the requested 2-4.
+R137,137,residence,invalid_category,Staying near campus,Value is not one of the expected questionnaire labels.
+R146,146,order_items,q10_item_count,漢堡 / 炸雞 / 西式快餐,Q10 contains 1 items instead of the requested 2-4.
+R157,157,residence,missing_required,,A required survey answer is blank.
+R163,163,dining_company,invalid_category,Usually with classmates,Value is not one of the expected questionnaire labels.
+R165,165,weekly_budget_hkd,zero_budget,0,Weekly budget is zero; confirm whether this means no fixed budget or an error.
+R168,168,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R175,175,weekly_budget_hkd,negative_numeric,-49,Value is negative.
+R178,178,order_items,q10_item_count,"碟頭飯 / 燒味飯, 湯粉麵 / 米線, 漢堡 / 炸雞 / 西式快餐, 中式點心 / 小菜（飲茶）, 熱飲 / 例湯 / 免費水（唔額外加錢買飲品）",Q10 contains 5 items instead of the requested 2-4.
+R181,181,weekly_budget_hkd,zero_budget,0,Weekly budget is zero; confirm whether this means no fixed budget or an error.
+R184,184,importance_price,invalid_likert,6,Likert value is not an integer from 1 to 5.
+R189,189,order_items,q10_item_count,"兩餸飯 / 三餸飯, 湯粉麵 / 米線, 中式點心 / 小菜（飲茶）, 加配小食（如薯條、雞翼、油菜）, 熱飲 / 例湯 / 免費水（唔額外加錢買飲品）",Q10 contains 5 items instead of the requested 2-4.
+R206,206,crowd_transfer,missing_required,,A required survey answer is blank.
+R210,210,weekly_budget_hkd,zero_budget,0,Weekly budget is zero; confirm whether this means no fixed budget or an error.
+R211,211,crowd_transfer,missing_required,,A required survey answer is blank.
+R218,218,record_level,duplicate_timestamp,2026年10月10日 下午05:46:34,Timestamp appears more than once.
+R219,219,record_level,duplicate_timestamp,2026年10月10日 下午05:46:34,Timestamp appears more than once.
+R220,220,record_level,duplicate_timestamp,2026年10月11日 上午12:50:32,Timestamp appears more than once.
+R220,220,year_of_study,missing_required,,A required survey answer is blank.
+R221,221,record_level,duplicate_timestamp,2026年10月11日 上午12:50:32,Timestamp appears more than once.
+R239,239,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R243,243,meal_spend_hkd,spend_over_budget,76,Reported meal spend exceeds the reported weekly budget.
+R245,245,order_items,q10_item_count,漢堡 / 炸雞 / 西式快餐,Q10 contains 1 items instead of the requested 2-4.
+R252,252,meal_spend_hkd,spend_over_budget,73,Reported meal spend exceeds the reported weekly budget.
+R260,260,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R264,264,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R276,276,year_of_study,missing_required,,A required survey answer is blank.
+R280,280,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R285,285,order_items,q10_item_count,三文治 / 沙律 / 輕食,Q10 contains 1 items instead of the requested 2-4.
+R286,286,meal_spend_hkd,spend_over_budget,73,Reported meal spend exceeds the reported weekly budget.
+R288,288,order_items,q10_item_count,中式點心 / 小菜（飲茶）,Q10 contains 1 items instead of the requested 2-4.
+R295,295,meal_spend_hkd,spend_over_budget,109,Reported meal spend exceeds the reported weekly budget.
+R296,296,importance_speed,invalid_likert,5.5,Likert value is not an integer from 1 to 5.
+R301,301,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R307,307,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R313,313,walk_queue_tolerance,missing_required,,A required survey answer is blank.
+R315,315,record_level,duplicate_timestamp,2026年10月23日 上午01:35:09,Timestamp appears more than once.
+R316,316,record_level,duplicate_timestamp,2026年10月23日 上午01:35:09,Timestamp appears more than once.
+R317,317,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R323,323,order_items,q10_item_count,兩餸飯 / 三餸飯,Q10 contains 1 items instead of the requested 2-4.
+R332,332,meal_spend_hkd,spend_over_budget,110,Reported meal spend exceeds the reported weekly budget.
+R336,336,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R341,341,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R347,347,order_items,q10_item_count,"湯粉麵 / 米線, 中式點心 / 小菜（飲茶）, 三文治 / 沙律 / 輕食, 加配小食（如薯條、雞翼、油菜）, 凍飲（加錢轉凍飲 / 汽水 / 咖啡）",Q10 contains 5 items instead of the requested 2-4.
+R352,352,record_level,duplicate_timestamp,2026年10月28日 上午05:08:16,Timestamp appears more than once.
+R353,353,record_level,duplicate_timestamp,2026年10月28日 上午05:08:16,Timestamp appears more than once.
+R356,356,meal_spend_hkd,negative_numeric,-47,Value is negative.
+R357,357,meal_spend_hkd,invalid_numeric,N/A,Value cannot be parsed as a number.
+R360,360,meal_spend_hkd,spend_over_budget,64,Reported meal spend exceeds the reported weekly budget.
+R361,361,main_venue,invalid_category,Some restaurant,Value is not one of the expected questionnaire labels.
+R371,371,weekly_budget_hkd,zero_budget,0,Weekly budget is zero; confirm whether this means no fixed budget or an error.
+R374,374,dining_company,missing_required,,A required survey answer is blank.
+R388,388,order_items,q10_item_count,凍飲（加錢轉凍飲 / 汽水 / 咖啡）,Q10 contains 1 items instead of the requested 2-4.
+R392,392,weekly_budget_hkd,invalid_numeric,unknown,Value cannot be parsed as a number.
+R415,415,crowd_transfer,missing_required,,A required survey answer is blank.
+R426,426,dining_company,missing_required,,A required survey answer is blank.
+R437,437,crowd_transfer,missing_required,,A required survey answer is blank.
+R441,441,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R441,441,importance_variety,invalid_likert,N/A,Likert value is not an integer from 1 to 5.
+R452,452,satisfaction_futai,invalid_likert,6,Likert value is not an integer from 1 to 5.
+R453,453,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R454,454,record_level,duplicate_timestamp,2026年11月9日 下午03:38:32,Timestamp appears more than once.
+R455,455,record_level,duplicate_timestamp,2026年11月9日 下午03:38:32,Timestamp appears more than once.
+R455,455,meal_spend_hkd,negative_numeric,-20,Value is negative.
+R457,457,weekly_budget_hkd,invalid_numeric,HK$50,Value cannot be parsed as a number.
+R458,458,walk_queue_tolerance,invalid_ordinal,About 15 minutes,Value is not one of the expected questionnaire labels.
+R459,459,importance_price,invalid_likert,N/A,Likert value is not an integer from 1 to 5.
+R463,463,weekly_budget_hkd,invalid_numeric,forty-five,Value cannot be parsed as a number.
+R464,464,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R477,477,weekly_budget_hkd,zero_budget,0,Weekly budget is zero; confirm whether this means no fixed budget or an error.
+R483,483,meal_spend_hkd,spend_over_budget,73,Reported meal spend exceeds the reported weekly budget.
+R485,485,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R485,485,meal_periods,missing_required,,A required survey answer is blank.
+R489,489,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R492,492,importance_speed,invalid_likert,5.5,Likert value is not an integer from 1 to 5.
+R493,493,residence,missing_required,,A required survey answer is blank.
+R494,494,main_venue,invalid_category,Some restaurant,Value is not one of the expected questionnaire labels.
+R495,495,walk_queue_tolerance,missing_required,,A required survey answer is blank.
+R499,499,order_items,q10_item_count,漢堡 / 炸雞 / 西式快餐,Q10 contains 1 items instead of the requested 2-4.
+R501,501,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R502,502,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R503,503,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R504,504,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R505,505,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R505,505,meal_periods,missing_required,,A required survey answer is blank.
+R506,506,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R507,507,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R507,507,importance_variety,invalid_likert,N/A,Likert value is not an integer from 1 to 5.
+R508,508,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R509,509,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R510,510,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R511,511,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R512,512,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R513,513,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R513,513,crowd_transfer,missing_required,,A required survey answer is blank.
+R514,514,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R515,515,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R516,516,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R517,517,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R518,518,record_level,duplicate_answers,,All required survey answers are identical to another record.
+R010,10,weekly_budget_hkd,iqr_outlier,2500,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R015,15,weekly_budget_hkd,iqr_outlier,2500,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R035,35,weekly_budget_hkd,iqr_outlier,2500,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R036,36,weekly_budget_hkd,iqr_outlier,2500,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R042,42,weekly_budget_hkd,iqr_outlier,2200,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R046,46,weekly_budget_hkd,iqr_outlier,2200,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R052,52,weekly_budget_hkd,iqr_outlier,2500,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R054,54,weekly_budget_hkd,iqr_outlier,2000,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R060,60,weekly_budget_hkd,iqr_outlier,2395,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R072,72,weekly_budget_hkd,iqr_outlier,2385,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R108,108,weekly_budget_hkd,iqr_outlier,1165,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R144,144,weekly_budget_hkd,iqr_outlier,2455,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R156,156,weekly_budget_hkd,iqr_outlier,2310,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R166,166,weekly_budget_hkd,iqr_outlier,2500,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R187,187,weekly_budget_hkd,iqr_outlier,2500,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R198,198,weekly_budget_hkd,iqr_outlier,2500,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R207,207,weekly_budget_hkd,iqr_outlier,2500,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R228,228,weekly_budget_hkd,iqr_outlier,2500,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R235,235,weekly_budget_hkd,iqr_outlier,2000,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R248,248,weekly_budget_hkd,iqr_outlier,2230,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R253,253,weekly_budget_hkd,iqr_outlier,2500,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R261,261,weekly_budget_hkd,iqr_outlier,2000,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R271,271,weekly_budget_hkd,iqr_outlier,1185,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R274,274,weekly_budget_hkd,iqr_outlier,2500,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R317,317,weekly_budget_hkd,iqr_outlier,2500,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R329,329,weekly_budget_hkd,iqr_outlier,2500,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R340,340,weekly_budget_hkd,iqr_outlier,2500,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R347,347,weekly_budget_hkd,iqr_outlier,2500,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R403,403,weekly_budget_hkd,iqr_outlier,2496,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R406,406,weekly_budget_hkd,iqr_outlier,2000,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R420,420,weekly_budget_hkd,iqr_outlier,2482,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R423,423,weekly_budget_hkd,iqr_outlier,2500,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R441,441,weekly_budget_hkd,iqr_outlier,2355,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R452,452,weekly_budget_hkd,iqr_outlier,2500,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R460,460,weekly_budget_hkd,iqr_outlier,2245,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R467,467,weekly_budget_hkd,iqr_outlier,2360,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R472,472,weekly_budget_hkd,iqr_outlier,2480,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R484,484,weekly_budget_hkd,iqr_outlier,2000,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R496,496,weekly_budget_hkd,iqr_outlier,2375,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R501,501,weekly_budget_hkd,iqr_outlier,2500,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R507,507,weekly_budget_hkd,iqr_outlier,2355,"Value lies outside the 1.5 x IQR review bounds [-250.00, 1150.00]."
+R003,3,meal_spend_hkd,iqr_outlier,90,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R006,6,meal_spend_hkd,iqr_outlier,85,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R010,10,meal_spend_hkd,iqr_outlier,200,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R015,15,meal_spend_hkd,iqr_outlier,180,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R016,16,meal_spend_hkd,iqr_outlier,105,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R031,31,meal_spend_hkd,iqr_outlier,100,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R035,35,meal_spend_hkd,iqr_outlier,195,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R036,36,meal_spend_hkd,iqr_outlier,200,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R044,44,meal_spend_hkd,iqr_outlier,140,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R050,50,meal_spend_hkd,iqr_outlier,95,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R052,52,meal_spend_hkd,iqr_outlier,180,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R060,60,meal_spend_hkd,iqr_outlier,200,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R066,66,meal_spend_hkd,iqr_outlier,90,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R072,72,meal_spend_hkd,iqr_outlier,200,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R098,98,meal_spend_hkd,iqr_outlier,86,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R103,103,meal_spend_hkd,iqr_outlier,105,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R109,109,meal_spend_hkd,iqr_outlier,-33,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R144,144,meal_spend_hkd,iqr_outlier,190,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R149,149,meal_spend_hkd,iqr_outlier,90,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R156,156,meal_spend_hkd,iqr_outlier,175,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R162,162,meal_spend_hkd,iqr_outlier,85,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R164,164,meal_spend_hkd,iqr_outlier,90,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R166,166,meal_spend_hkd,iqr_outlier,195,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R167,167,meal_spend_hkd,iqr_outlier,95,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R168,168,meal_spend_hkd,iqr_outlier,200,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R186,186,meal_spend_hkd,iqr_outlier,95,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R187,187,meal_spend_hkd,iqr_outlier,190,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R192,192,meal_spend_hkd,iqr_outlier,140,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R198,198,meal_spend_hkd,iqr_outlier,200,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R203,203,meal_spend_hkd,iqr_outlier,85,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R204,204,meal_spend_hkd,iqr_outlier,105,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R207,207,meal_spend_hkd,iqr_outlier,180,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R228,228,meal_spend_hkd,iqr_outlier,200,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R233,233,meal_spend_hkd,iqr_outlier,200,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R235,235,meal_spend_hkd,iqr_outlier,110,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R238,238,meal_spend_hkd,iqr_outlier,90,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R244,244,meal_spend_hkd,iqr_outlier,180,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R248,248,meal_spend_hkd,iqr_outlier,190,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R253,253,meal_spend_hkd,iqr_outlier,190,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R273,273,meal_spend_hkd,iqr_outlier,110,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R274,274,meal_spend_hkd,iqr_outlier,200,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R288,288,meal_spend_hkd,iqr_outlier,95,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R295,295,meal_spend_hkd,iqr_outlier,109,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R317,317,meal_spend_hkd,iqr_outlier,170,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R320,320,meal_spend_hkd,iqr_outlier,100,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R324,324,meal_spend_hkd,iqr_outlier,95,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R329,329,meal_spend_hkd,iqr_outlier,200,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R332,332,meal_spend_hkd,iqr_outlier,110,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R336,336,meal_spend_hkd,iqr_outlier,90,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R337,337,meal_spend_hkd,iqr_outlier,180,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R340,340,meal_spend_hkd,iqr_outlier,200,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R344,344,meal_spend_hkd,iqr_outlier,95,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R347,347,meal_spend_hkd,iqr_outlier,190,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R349,349,meal_spend_hkd,iqr_outlier,140,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R356,356,meal_spend_hkd,iqr_outlier,-47,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R361,361,meal_spend_hkd,iqr_outlier,110,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R367,367,meal_spend_hkd,iqr_outlier,90,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R377,377,meal_spend_hkd,iqr_outlier,115,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R381,381,meal_spend_hkd,iqr_outlier,85,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R386,386,meal_spend_hkd,iqr_outlier,90,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R393,393,meal_spend_hkd,iqr_outlier,85,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R400,400,meal_spend_hkd,iqr_outlier,105,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R403,403,meal_spend_hkd,iqr_outlier,196,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R404,404,meal_spend_hkd,iqr_outlier,95,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R420,420,meal_spend_hkd,iqr_outlier,197,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R423,423,meal_spend_hkd,iqr_outlier,185,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R424,424,meal_spend_hkd,iqr_outlier,110,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R441,441,meal_spend_hkd,iqr_outlier,200,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R449,449,meal_spend_hkd,iqr_outlier,90,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R452,452,meal_spend_hkd,iqr_outlier,200,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R453,453,meal_spend_hkd,iqr_outlier,100,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R455,455,meal_spend_hkd,iqr_outlier,-20,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R456,456,meal_spend_hkd,iqr_outlier,105,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R457,457,meal_spend_hkd,iqr_outlier,100,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R458,458,meal_spend_hkd,iqr_outlier,85,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R460,460,meal_spend_hkd,iqr_outlier,195,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R467,467,meal_spend_hkd,iqr_outlier,195,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R472,472,meal_spend_hkd,iqr_outlier,200,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R475,475,meal_spend_hkd,iqr_outlier,115,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R496,496,meal_spend_hkd,iqr_outlier,195,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R501,501,meal_spend_hkd,iqr_outlier,170,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R502,502,meal_spend_hkd,iqr_outlier,200,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R507,507,meal_spend_hkd,iqr_outlier,200,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R509,509,meal_spend_hkd,iqr_outlier,90,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R512,512,meal_spend_hkd,iqr_outlier,100,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."
+R517,517,meal_spend_hkd,iqr_outlier,95,"Value lies outside the 1.5 x IQR review bounds [22.50, 82.50]."

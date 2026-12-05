@@ -1,0 +1,7 @@
+{
+  "injected_defect_checks": 95,
+  "detected_defect_checks": 95,
+  "recall": 1.0,
+  "appended_duplicate_rows": 18,
+  "duplicate_copy_rows_flagged": 18
+}

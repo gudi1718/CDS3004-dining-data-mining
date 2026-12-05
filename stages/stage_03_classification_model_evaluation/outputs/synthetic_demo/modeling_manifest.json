@@ -1,0 +1,15 @@
+{
+  "synthetic": true,
+  "real_data_used": false,
+  "source_cleaned_rows": 461,
+  "train_rows": 368,
+  "test_rows": 93,
+  "target": "venue_group_binary_futai",
+  "seed": 3004,
+  "test_fraction": 0.2,
+  "imputation_fitted_on": "training only",
+  "scaling_fitted_on": "training only",
+  "transformed_features": 34,
+  "generated_at_utc": "2026-11-15T10:18:20.385817+00:00",
+  "warning": "Simulation data only; not empirical evidence about Lingnan students."
+}

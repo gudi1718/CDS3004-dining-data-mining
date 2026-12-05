@@ -1,0 +1,48 @@
+﻿variable,label,data_type,role,non_missing,missing,notes
+response_id,Stable respondent ID assigned in raw row order,text,identifier,461,0,
+source_row_number,One-based source data row,number,metadata,461,0,
+response_timestamp_original,Response Timestamp Original,text,metadata,461,0,
+response_timestamp,Response timestamp,datetime,metadata,461,0,
+year_of_study,Year of study,text,predictor,461,0,
+residence,Residence arrangement,text,predictor,461,0,
+weekly_budget_hkd,Weekly dining budget near campus (HKD),number,predictor,453,8,
+weekly_budget_missing,Weekly budget is blank after approved preprocessing,boolean,derived_predictor,461,0,
+dining_company,Typical dining companions,text,predictor,461,0,
+main_venue,Most frequent main dining venue,text,outcome,461,0,
+main_venue_group,Detailed main dining venue category,text,outcome,461,0,
+venue_group,Binary venue group: Campus or Fu Tai,text,outcome,461,0,
+venue_group_binary_futai,"Classification target: 1=Fu Tai, 0=Campus",number,outcome,461,0,
+meal_spend_hkd,Typical lunch or dinner spend (HKD),number,derived_predictor,461,0,Meal-period option flag
+meal_spend_missing,Meal spend is blank after approved preprocessing,boolean,derived_predictor,461,0,Meal-period option flag
+meal_periods,"Usual meal periods, original multi-select text",text,derived_predictor,461,0,Meal-period option flag
+meal_breakfast,Meal Breakfast,boolean,derived_predictor,461,0,Meal-period option flag
+meal_lunch_peak,Meal Lunch Peak,boolean,derived_predictor,461,0,Meal-period option flag
+meal_afternoon_tea,Meal Afternoon Tea,boolean,derived_predictor,461,0,Meal-period option flag
+meal_dinner,Meal Dinner,boolean,derived_predictor,461,0,Meal-period option flag
+meal_late_night,Meal Late Night,boolean,derived_predictor,461,0,Meal-period option flag
+walk_queue_tolerance,Acceptable walking plus queue time,text,predictor,461,0,
+walk_queue_score,"Ordinal walking/queuing tolerance, 0=fastest to 3=longest",number,derived_predictor,461,0,
+crowd_transfer,Frequency of transferring to Fu Tai because campus is crowded,text,predictor,461,0,
+crowd_transfer_score,"Ordinal crowd-transfer frequency, 0=never to 3=often",number,derived_predictor,461,0,
+crowd_transfer_often,Binary flag for occasional or frequent transfer to Fu Tai,boolean,derived_predictor,461,0,
+order_items,"Usual food and drink combination, original multi-select text",text,derived_predictor,461,0,Original multi-select option flag
+q10_item_count,Number of selected Q10 food/drink items,number,derived_predictor,461,0,
+order_rice_plate,Order Rice Plate,boolean,derived_predictor,461,0,Original multi-select option flag
+order_two_or_three_dishes,Order Two Or Three Dishes,boolean,derived_predictor,461,0,Original multi-select option flag
+order_noodles,Order Noodles,boolean,derived_predictor,461,0,Original multi-select option flag
+order_western_fast_food,Order Western Fast Food,boolean,derived_predictor,461,0,Original multi-select option flag
+order_dim_sum,Order Dim Sum,boolean,derived_predictor,461,0,Original multi-select option flag
+order_light_food,Order Light Food,boolean,derived_predictor,461,0,Original multi-select option flag
+order_side_dish,Order Side Dish,boolean,derived_predictor,461,0,Original multi-select option flag
+order_cold_drink,Order Cold Drink,boolean,derived_predictor,461,0,Original multi-select option flag
+order_free_or_hot_drink,Order Free Or Hot Drink,boolean,derived_predictor,461,0,Original multi-select option flag
+importance_price,Importance of price and value,number,predictor,461,0,
+importance_taste,Importance of taste and quality,number,predictor,461,0,
+importance_convenience,Importance of location convenience,number,predictor,461,0,
+importance_speed,Importance of speed and short queues,number,predictor,461,0,
+importance_variety,Importance of menu variety,number,predictor,461,0,
+importance_ambience,Importance of dining ambience,number,predictor,461,0,
+satisfaction_campus,Overall satisfaction with campus dining,number,predictor,461,0,
+satisfaction_futai,Overall satisfaction with Fu Tai dining,number,predictor,461,0,
+satisfaction_gap_futai_minus_campus,Paired satisfaction gap: Fu Tai minus campus,number,derived_predictor,461,0,
+comment,Optional comment,text,predictor,461,0,

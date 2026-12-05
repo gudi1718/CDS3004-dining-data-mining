@@ -1,0 +1,17 @@
+﻿itemset_size,food_count,itemset,food_items,venue,support_count,support,confidence,lift,best_single_food,best_single_food_lift,incremental_lift,incremental_status,qualifies_selected_threshold
+2,1,order=two_or_three_dishes + venue=Campus,two_or_three_dishes,Campus,133,0.2975391498881432,0.3866279069767442,1.243328592939602,two_or_three_dishes,1.243328592939602,0.0,single_food,False
+2,1,order=dim_sum + venue=Campus,dim_sum,Campus,87,0.19463087248322147,0.90625,2.914343525179856,dim_sum,2.914343525179856,0.0,single_food,True
+2,1,order=noodles + venue=Campus,noodles,Campus,79,0.1767337807606264,0.3333333333333333,1.0719424460431655,noodles,1.0719424460431655,0.0,single_food,False
+2,1,order=cold_drink + venue=Campus,cold_drink,Campus,61,0.13646532438478748,0.3177083333333333,1.021695143884892,cold_drink,1.021695143884892,0.0,single_food,False
+2,1,order=rice_plate + venue=Campus,rice_plate,Campus,50,0.11185682326621924,0.4,1.2863309352517986,rice_plate,1.2863309352517986,0.0,single_food,False
+2,1,order=free_or_hot_drink + venue=Campus,free_or_hot_drink,Campus,47,0.10514541387024609,0.39166666666666666,1.2595323741007196,free_or_hot_drink,1.2595323741007196,0.0,single_food,False
+2,1,order=light_food + venue=Campus,light_food,Campus,34,0.07606263982102908,0.3953488372093023,1.2713735987953823,light_food,1.2713735987953823,0.0,single_food,False
+2,1,order=side_dish + venue=Campus,side_dish,Campus,30,0.06711409395973154,0.32967032967032966,1.06016285872401,side_dish,1.06016285872401,0.0,single_food,False
+2,1,order=two_or_three_dishes + venue=Fu_Tai,two_or_three_dishes,Fu_Tai,211,0.4720357941834452,0.6133720930232558,0.8901861220175173,two_or_three_dishes,0.8901861220175173,0.0,single_food,False
+2,1,order=western_fast_food + venue=Fu_Tai,western_fast_food,Fu_Tai,196,0.43847874720357943,0.98989898989899,1.4366391184573004,western_fast_food,1.4366391184573004,0.0,single_food,True
+2,1,order=noodles + venue=Fu_Tai,noodles,Fu_Tai,158,0.3534675615212528,0.6666666666666666,0.9675324675324676,noodles,0.9675324675324676,0.0,single_food,False
+2,1,order=cold_drink + venue=Fu_Tai,cold_drink,Fu_Tai,131,0.2930648769574944,0.6822916666666666,0.9902090097402597,cold_drink,0.9902090097402597,0.0,single_food,False
+2,1,order=rice_plate + venue=Fu_Tai,rice_plate,Fu_Tai,75,0.16778523489932887,0.6,0.8707792207792208,rice_plate,0.8707792207792208,0.0,single_food,False
+2,1,order=free_or_hot_drink + venue=Fu_Tai,free_or_hot_drink,Fu_Tai,73,0.16331096196868009,0.6083333333333333,0.8828733766233766,free_or_hot_drink,0.8828733766233766,0.0,single_food,False
+2,1,order=side_dish + venue=Fu_Tai,side_dish,Fu_Tai,61,0.13646532438478748,0.6703296703296703,0.9728485799914371,side_dish,0.9728485799914371,0.0,single_food,False
+2,1,order=light_food + venue=Fu_Tai,light_food,Fu_Tai,52,0.116331096196868,0.6046511627906976,0.8775294472968892,light_food,0.8775294472968892,0.0,single_food,False

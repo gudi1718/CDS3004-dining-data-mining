@@ -1,0 +1,21 @@
+{
+  "dataset": "SYNTHETIC_500_messy_raw.csv",
+  "synthetic": true,
+  "intended_use": "Educational presentation and data-mining method demonstration only.",
+  "warning": "This is simulated data. Do not present it as observed Lingnan student opinion, do not merge it with the 17 real pilot responses, and do not call it a real sample.",
+  "base_cases": 500,
+  "exported_rows_after_duplicate_injection": 518,
+  "questionnaire_columns": 20,
+  "random_seed": 20261115,
+  "campus_main_venue_rows": 204,
+  "fu_tai_main_venue_rows": 312,
+  "injected_issue_records": 110,
+  "generated_on_utc": "2026-11-15T10:15:44.139672+00:00",
+  "ground_truth_file": "INTERNAL_ground_truth_500.csv",
+  "issue_log_file": "INTERNAL_injected_issues.csv",
+  "important_files": {
+    "SYNTHETIC_500_messy_raw.csv": "Messy data for the cleaning demonstration. Safe to show as simulation.",
+    "INTERNAL_ground_truth_500.csv": "Internal benchmark reference. Not an input to analysis.",
+    "INTERNAL_injected_issues.csv": "Internal injected-defect key. Not an input to analysis."
+  }
+}

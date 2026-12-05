@@ -1,0 +1,111 @@
+﻿synthetic_case_id,source_data_row,field,issue_type,original_value,corrupted_value,classification
+SYN0495,495,walk,missing_required,20 - 30 分鐘,,injected_defect
+SYN0493,493,residence,missing_required,跨區走讀（每日搭車返屋企）,,injected_defect
+SYN0437,437,crowd,missing_required,偶爾會,,injected_defect
+SYN0313,313,walk,missing_required,10 - 20 分鐘,,injected_defect
+SYN0485,485,periods,missing_required,午市高峰 (12:00 - 14:00),,injected_defect
+SYN0415,415,crowd,missing_required,很少會,,injected_defect
+SYN0037,37,crowd,missing_required,很少會,,injected_defect
+SYN0220,220,year,missing_required,Year 2,,injected_defect
+SYN0276,276,year,missing_required,Year 3,,injected_defect
+SYN0157,157,residence,missing_required,校內宿生（南宿 / 北宿）,,injected_defect
+SYN0206,206,crowd,missing_required,偶爾會,,injected_defect
+SYN0374,374,company,missing_required,4 人或以上一大班人食,,injected_defect
+SYN0426,426,company,missing_required,2–3 人小圈子一齊食,,injected_defect
+SYN0077,77,crowd,missing_required,經常會,,injected_defect
+SYN0211,211,crowd,missing_required,很少會,,injected_defect
+SYN0007,7,year,missing_required,Year 2,,injected_defect
+SYN0441,441,variety,invalid_likert,3,N/A,injected_defect
+SYN0492,492,speed,invalid_likert,4,5.5,injected_defect
+SYN0068,68,convenience,invalid_likert,3,0,injected_defect
+SYN0184,184,price,invalid_likert,4,6,injected_defect
+SYN0452,452,futai_satisfaction,invalid_likert,3,6,injected_defect
+SYN0102,102,taste,invalid_likert,4,N/A,injected_defect
+SYN0296,296,speed,invalid_likert,3,5.5,injected_defect
+SYN0459,459,price,invalid_likert,2,N/A,injected_defect
+SYN0163,163,company,invalid_category,2–3 人小圈子一齊食,Usually with classmates,injected_defect
+SYN0137,137,residence,invalid_category,校內宿生（南宿 / 北宿）,Staying near campus,injected_defect
+SYN0361,361,venue,invalid_category,富泰商場連鎖快餐（麥當勞、KFC、大家樂等）,Some restaurant,injected_defect
+SYN0494,494,venue,invalid_category,富泰商場茶餐廳 / 米線 / 其他小店,Some restaurant,injected_defect
+SYN0458,458,walk,invalid_ordinal,10 分鐘以內（求快，趕住上堂）,About 15 minutes,injected_defect
+SYN0033,33,crowd,invalid_ordinal,很少會,Sometimes,injected_defect
+SYN0463,463,budget,invalid_numeric,330,forty-five,injected_defect
+SYN0457,457,budget,invalid_numeric,430,HK$50,injected_defect
+SYN0134,134,budget,invalid_numeric,410,N/A,injected_defect
+SYN0392,392,budget,invalid_numeric,700,unknown,injected_defect
+SYN0357,357,spend,invalid_numeric,95,N/A,injected_defect
+SYN0175,175,budget,negative_numeric,580,-49,injected_defect
+SYN0455,455,spend,negative_numeric,55,-20,injected_defect
+SYN0356,356,spend,negative_numeric,85,-47,injected_defect
+SYN0109,109,spend,negative_numeric,50,-33,injected_defect
+SYN0178,178,order,q10_item_count,"三文治 / 沙律 / 輕食, 加配小食（如薯條、雞翼、油菜）","碟頭飯 / 燒味飯, 湯粉麵 / 米線, 漢堡 / 炸雞 / 西式快餐, 中式點心 / 小菜（飲茶）, 熱飲 / 例湯 / 免費水（唔額外加錢買飲品）",injected_defect
+SYN0288,288,order,q10_item_count,"漢堡 / 炸雞 / 西式快餐, 三文治 / 沙律 / 輕食",中式點心 / 小菜（飲茶）,injected_defect
+SYN0135,135,order,q10_item_count,"湯粉麵 / 米線, 中式點心 / 小菜（飲茶）, 加配小食（如薯條、雞翼、油菜）","湯粉麵 / 米線, 漢堡 / 炸雞 / 西式快餐, 中式點心 / 小菜（飲茶）, 三文治 / 沙律 / 輕食, 加配小食（如薯條、雞翼、油菜）",injected_defect
+SYN0031,31,order,q10_item_count,"湯粉麵 / 米線, 三文治 / 沙律 / 輕食, 熱飲 / 例湯 / 免費水（唔額外加錢買飲品）","碟頭飯 / 燒味飯, 湯粉麵 / 米線, 加配小食（如薯條、雞翼、油菜）, 凍飲（加錢轉凍飲 / 汽水 / 咖啡）, 熱飲 / 例湯 / 免費水（唔額外加錢買飲品）",injected_defect
+SYN0245,245,order,q10_item_count,"加配小食（如薯條、雞翼、油菜）, 凍飲（加錢轉凍飲 / 汽水 / 咖啡）",漢堡 / 炸雞 / 西式快餐,injected_defect
+SYN0285,285,order,q10_item_count,"碟頭飯 / 燒味飯, 湯粉麵 / 米線, 加配小食（如薯條、雞翼、油菜）",三文治 / 沙律 / 輕食,injected_defect
+SYN0189,189,order,q10_item_count,"兩餸飯 / 三餸飯, 湯粉麵 / 米線, 凍飲（加錢轉凍飲 / 汽水 / 咖啡）, 熱飲 / 例湯 / 免費水（唔額外加錢買飲品）","兩餸飯 / 三餸飯, 湯粉麵 / 米線, 中式點心 / 小菜（飲茶）, 加配小食（如薯條、雞翼、油菜）, 熱飲 / 例湯 / 免費水（唔額外加錢買飲品）",injected_defect
+SYN0499,499,order,q10_item_count,"碟頭飯 / 燒味飯, 中式點心 / 小菜（飲茶）, 加配小食（如薯條、雞翼、油菜）, 熱飲 / 例湯 / 免費水（唔額外加錢買飲品）",漢堡 / 炸雞 / 西式快餐,injected_defect
+SYN0323,323,order,q10_item_count,"碟頭飯 / 燒味飯, 兩餸飯 / 三餸飯, 加配小食（如薯條、雞翼、油菜）",兩餸飯 / 三餸飯,injected_defect
+SYN0082,82,order,q10_item_count,"漢堡 / 炸雞 / 西式快餐, 熱飲 / 例湯 / 免費水（唔額外加錢買飲品）",加配小食（如薯條、雞翼、油菜）,injected_defect
+SYN0347,347,order,q10_item_count,"凍飲（加錢轉凍飲 / 汽水 / 咖啡）, 熱飲 / 例湯 / 免費水（唔額外加錢買飲品）","湯粉麵 / 米線, 中式點心 / 小菜（飲茶）, 三文治 / 沙律 / 輕食, 加配小食（如薯條、雞翼、油菜）, 凍飲（加錢轉凍飲 / 汽水 / 咖啡）",injected_defect
+SYN0388,388,order,q10_item_count,"兩餸飯 / 三餸飯, 加配小食（如薯條、雞翼、油菜）, 凍飲（加錢轉凍飲 / 汽水 / 咖啡）, 熱飲 / 例湯 / 免費水（唔額外加錢買飲品）",凍飲（加錢轉凍飲 / 汽水 / 咖啡）,injected_defect
+SYN0019,19,order,q10_item_count,"湯粉麵 / 米線, 加配小食（如薯條、雞翼、油菜）, 凍飲（加錢轉凍飲 / 汽水 / 咖啡）","碟頭飯 / 燒味飯, 湯粉麵 / 米線, 漢堡 / 炸雞 / 西式快餐, 加配小食（如薯條、雞翼、油菜）, 熱飲 / 例湯 / 免費水（唔額外加錢買飲品）",injected_defect
+SYN0146,146,order,q10_item_count,"碟頭飯 / 燒味飯, 凍飲（加錢轉凍飲 / 汽水 / 咖啡）, 熱飲 / 例湯 / 免費水（唔額外加錢買飲品）",漢堡 / 炸雞 / 西式快餐,injected_defect
+SYN0210,210,budget,zero_budget,560,0,injected_defect
+SYN0181,181,budget,zero_budget,430,0,injected_defect
+SYN0477,477,budget,zero_budget,540,0,injected_defect
+SYN0118,118,budget,zero_budget,450,0,injected_defect
+SYN0165,165,budget,zero_budget,560,0,injected_defect
+SYN0132,132,budget,zero_budget,530,0,injected_defect
+SYN0004,4,budget,zero_budget,510,0,injected_defect
+SYN0371,371,budget,zero_budget,640,0,injected_defect
+SYN0360,360,budget,spend_over_budget,280,20,injected_defect
+SYN0332,332,budget,spend_over_budget,560,20,injected_defect
+SYN0286,286,budget,spend_over_budget,510,20,injected_defect
+SYN0243,243,budget,spend_over_budget,420,20,injected_defect
+SYN0002,2,budget,spend_over_budget,430,20,injected_defect
+SYN0252,252,budget,spend_over_budget,400,20,injected_defect
+SYN0295,295,budget,spend_over_budget,350,20,injected_defect
+SYN0098,98,budget,spend_over_budget,720,20,injected_defect
+SYN0121,121,budget,spend_over_budget,390,20,injected_defect
+SYN0483,483,budget,spend_over_budget,430,20,injected_defect
+SYN0235,235,budget,iqr_outlier,710,2000,review_cue_retain
+SYN0261,261,budget,iqr_outlier,490,2000,review_cue_retain
+SYN0406,406,budget,iqr_outlier,370,2000,review_cue_retain
+SYN0046,46,budget,iqr_outlier,310,2200,review_cue_retain
+SYN0484,484,budget,iqr_outlier,390,2000,review_cue_retain
+SYN0054,54,budget,iqr_outlier,280,2000,review_cue_retain
+SYN0042,42,budget,iqr_outlier,230,2200,review_cue_retain
+SYN0244,244,spend,iqr_outlier,90,180,review_cue_retain
+SYN0337,337,spend,iqr_outlier,60,180,review_cue_retain
+SYN0192,192,spend,iqr_outlier,80,140,review_cue_retain
+SYN0233,233,spend,iqr_outlier,75,200,review_cue_retain
+SYN0044,44,spend,iqr_outlier,55,140,review_cue_retain
+SYN0168,168,spend,iqr_outlier,30,200,review_cue_retain
+SYN0349,349,spend,iqr_outlier,30,140,review_cue_retain
+SYN0455,455,timestamp,duplicate_timestamp,2026年11月10日 上午07:19:49,2026年11月10日 上午05:34:00,injected_defect
+SYN0015,15,timestamp,duplicate_timestamp,2026年9月17日 上午05:38:19,2026年9月17日 上午05:32:18,injected_defect
+SYN0316,316,timestamp,duplicate_timestamp,2026年10月26日 下午08:20:55,2026年10月26日 下午07:42:56,injected_defect
+SYN0221,221,timestamp,duplicate_timestamp,2026年10月15日 上午09:41:19,2026年10月15日 上午08:48:12,injected_defect
+SYN0353,353,timestamp,duplicate_timestamp,2026年10月30日 下午05:06:31,2026年10月30日 下午04:52:52,injected_defect
+SYN0219,219,timestamp,duplicate_timestamp,2026年10月15日 上午05:01:39,2026年10月15日 上午01:30:59,injected_defect
+EXPORT,,,duplicate_answer_exports_appended,,18,injected_defect
+DUPLICATE,501,record_level,duplicate_answers,,,injected_defect
+DUPLICATE,502,record_level,duplicate_answers,,,injected_defect
+DUPLICATE,503,record_level,duplicate_answers,,,injected_defect
+DUPLICATE,504,record_level,duplicate_answers,,,injected_defect
+DUPLICATE,505,record_level,duplicate_answers,,,injected_defect
+DUPLICATE,506,record_level,duplicate_answers,,,injected_defect
+DUPLICATE,507,record_level,duplicate_answers,,,injected_defect
+DUPLICATE,508,record_level,duplicate_answers,,,injected_defect
+DUPLICATE,509,record_level,duplicate_answers,,,injected_defect
+DUPLICATE,510,record_level,duplicate_answers,,,injected_defect
+DUPLICATE,511,record_level,duplicate_answers,,,injected_defect
+DUPLICATE,512,record_level,duplicate_answers,,,injected_defect
+DUPLICATE,513,record_level,duplicate_answers,,,injected_defect
+DUPLICATE,514,record_level,duplicate_answers,,,injected_defect
+DUPLICATE,515,record_level,duplicate_answers,,,injected_defect
+DUPLICATE,516,record_level,duplicate_answers,,,injected_defect
+DUPLICATE,517,record_level,duplicate_answers,,,injected_defect
+DUPLICATE,518,record_level,duplicate_answers,,,injected_defect

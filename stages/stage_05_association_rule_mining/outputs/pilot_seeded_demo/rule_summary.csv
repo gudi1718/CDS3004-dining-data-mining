@@ -1,0 +1,14 @@
+﻿consequent,consequent_support,qualifying_rules,nonredundant_rules,max_lift,median_confidence,strongest_rule,view
+venue=Campus,0.3036876355748373,129,111,3.292857142857143,0.84375,budget=low_budget + year=3 => venue=Campus,decision_context_to_venue
+venue=Fu_Tai,0.6963123644251626,214,168,1.4361370716510904,0.9347826086956522,company=alone + year=4_plus => venue=Fu_Tai,decision_context_to_venue
+order=cold_drink,0.4229934924078091,2,2,1.963407214254672,0.8152542372881356,meal=dinner + order=western_fast_food => order=cold_drink,meal_and_order_combination
+order=dim_sum,0.21908893709327548,5,5,3.6514851485148516,0.6588235294117647,order=light_food + order=two_or_three_dishes => order=dim_sum,meal_and_order_combination
+order=free_or_hot_drink,0.26898047722342733,19,19,3.5800477897252088,0.8125,meal=breakfast + meal=late_night => order=free_or_hot_drink,meal_and_order_combination
+order=light_food,0.19305856832971802,8,8,4.351011235955056,0.7857142857142857,meal=late_night + order=side_dish => order=light_food,meal_and_order_combination
+order=noodles,0.527114967462039,12,11,1.7297264584846286,0.7524813895781637,order=dim_sum + order=light_food => order=noodles,meal_and_order_combination
+order=rice_plate,0.27765726681127983,5,5,2.9346064814814814,0.696969696969697,order=free_or_hot_drink + order=noodles => order=rice_plate,meal_and_order_combination
+order=side_dish,0.210412147505423,10,10,4.356529209621993,0.8002645502645502,order=free_or_hot_drink + order=light_food => order=side_dish,meal_and_order_combination
+order=two_or_three_dishes,0.7505422993492408,15,14,1.3093980466414192,0.9411764705882353,meal=breakfast + order=dim_sum => order=two_or_three_dishes,meal_and_order_combination
+order=western_fast_food,0.44251626898047725,5,5,1.9907796451914097,0.7272727272727273,meal=afternoon_tea + order=rice_plate => order=western_fast_food,meal_and_order_combination
+venue=Campus,0.31096196868008946,10,8,3.215827338129497,0.9047379032258065,order=dim_sum + order=light_food => venue=Campus,q10_order_to_venue
+venue=Fu_Tai,0.6890380313199105,12,9,1.4512987012987013,0.984259661311333,order=free_or_hot_drink + order=light_food => venue=Fu_Tai,q10_order_to_venue

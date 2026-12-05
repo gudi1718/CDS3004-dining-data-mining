@@ -1,0 +1,34 @@
+﻿feature,importance
+bool__order_western_fast_food,0.4292634822547178
+cat__dining_company_自己一個食為主,0.23313061451673908
+num__importance_price,0.10370887602284536
+num__importance_speed,0.09494299752393918
+bool__order_dim_sum,0.04151499241502189
+num__walk_queue_score,0.02447807477269547
+num__importance_variety,0.022368522311936572
+bool__order_rice_plate,0.020810732454227564
+bool__meal_lunch_peak,0.01562195228829451
+num__weekly_budget_hkd,0.014159755439582615
+cat__year_of_study_Year 1,0.0
+cat__year_of_study_Year 3,0.0
+cat__year_of_study_Year 2,0.0
+num__importance_taste,0.0
+num__crowd_transfer_score,0.0
+num__importance_convenience,0.0
+num__importance_ambience,0.0
+cat__dining_company_2–3 人小圈子一齊食,0.0
+cat__residence_跨區走讀（每日搭車返屋企）,0.0
+cat__residence_校外租屋（屯門區內）,0.0
+cat__residence_校內宿生（南宿 / 北宿）,0.0
+cat__year_of_study_Year 4 或以上,0.0
+bool__meal_afternoon_tea,0.0
+bool__meal_breakfast,0.0
+cat__dining_company_4 人或以上一大班人食,0.0
+bool__meal_late_night,0.0
+bool__meal_dinner,0.0
+bool__order_noodles,0.0
+bool__order_two_or_three_dishes,0.0
+bool__order_light_food,0.0
+bool__order_side_dish,0.0
+bool__order_cold_drink,0.0
+bool__order_free_or_hot_drink,0.0

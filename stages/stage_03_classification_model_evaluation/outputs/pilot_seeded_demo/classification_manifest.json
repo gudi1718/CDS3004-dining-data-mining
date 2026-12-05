@@ -1,0 +1,113 @@
+{
+  "synthetic": true,
+  "real_data_used": false,
+  "train_rows": 369,
+  "test_rows": 92,
+  "target": "venue_group_binary_futai",
+  "positive_class": "Campus",
+  "features": [
+    "weekly_budget_hkd",
+    "walk_queue_score",
+    "crowd_transfer_score",
+    "importance_price",
+    "importance_taste",
+    "importance_convenience",
+    "importance_speed",
+    "importance_variety",
+    "importance_ambience",
+    "year_of_study",
+    "residence",
+    "dining_company",
+    "meal_breakfast",
+    "meal_lunch_peak",
+    "meal_afternoon_tea",
+    "meal_dinner",
+    "meal_late_night",
+    "order_rice_plate",
+    "order_two_or_three_dishes",
+    "order_noodles",
+    "order_western_fast_food",
+    "order_dim_sum",
+    "order_light_food",
+    "order_side_dish",
+    "order_cold_drink",
+    "order_free_or_hot_drink"
+  ],
+  "excluded": [
+    "response_id",
+    "source_row_number",
+    "response_timestamp_original",
+    "response_timestamp",
+    "main_venue",
+    "main_venue_group",
+    "venue_group",
+    "satisfaction_campus",
+    "satisfaction_futai",
+    "satisfaction_gap_futai_minus_campus",
+    "meal_spend_hkd",
+    "meal_spend_missing",
+    "comment"
+  ],
+  "cv": {
+    "type": "StratifiedKFold",
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 3004,
+    "selection_metric": "cv_accuracy_mean"
+  },
+  "selected_decision_tree": {
+    "criterion": "entropy",
+    "max_depth": 4
+  },
+  "selected_knn": {
+    "k": 3,
+    "metric": "euclidean"
+  },
+  "selected_svm": {
+    "kernel": "rbf",
+    "C": 1.0,
+    "gamma": "scale"
+  },
+  "test_metrics": [
+    {
+      "model": "selected_decision_tree",
+      "accuracy": 0.9347826086956522,
+      "precision": 0.84375,
+      "sensitivity": 0.9642857142857143,
+      "f1_score": 0.9,
+      "roc_auc": 0.9868861607142857
+    },
+    {
+      "model": "selected_knn",
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "sensitivity": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0
+    },
+    {
+      "model": "selected_svm",
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "sensitivity": 1.0,
+      "f1_score": 1.0,
+      "roc_auc": 1.0
+    },
+    {
+      "model": "dummy_baseline",
+      "accuracy": 0.6956521739130435,
+      "precision": 0.0,
+      "sensitivity": 0.0,
+      "f1_score": 0.0,
+      "roc_auc": 0.5
+    }
+  ],
+  "preprocessing": {
+    "decision_tree": "median/mode imputation + one-hot encoding",
+    "knn": "median imputation + standardization + one-hot encoding",
+    "svm": "median imputation + min-max scaling + one-hot encoding"
+  },
+  "preprocessing_fitted_inside_each_fold": true,
+  "generated_at_utc": "2026-11-15T14:32:08.493344+00:00",
+  "warning": "Synthetic demonstration only; not empirical evidence about Lingnan students."
+}

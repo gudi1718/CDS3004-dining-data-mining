@@ -1,0 +1,462 @@
+﻿response_id,main_venue_group,weekly_budget_hkd,walk_queue_score,crowd_transfer_score,importance_price,importance_taste,importance_convenience,importance_speed,importance_variety,importance_ambience,dining_company,kmeans_cluster,kmeans_profile,ward_cluster,ward_profile,dbscan_cluster,dbscan_profile
+R001,Fu Tai rice shop,625.0,0,2,3.0,3.0,3.0,3.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R002,Fu Tai cafe / noodle / small shop,20.0,1,3,4.0,3.0,2.0,2.0,3.0,4.0,自己一個食為主,2,Budget-constrained low-involvement,0,Convenience-and-value oriented,-1,Noise
+R003,Fu Tai chain fast food,470.0,0,0,4.0,4.0,3.0,4.0,5.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R004,Campus canteen,,2,3,2.0,2.0,2.0,3.0,3.0,3.0,2–3 人小圈子一齊食,2,Budget-constrained low-involvement,2,Budget-constrained low-involvement,1,Budget-constrained low-involvement
+R005,Fu Tai cafe / noodle / small shop,1095.0,3,2,3.0,5.0,4.0,3.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R006,Fu Tai cafe / noodle / small shop,485.0,3,3,3.0,5.0,2.0,2.0,4.0,5.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R008,Campus canteen,215.0,2,3,2.0,2.0,2.0,3.0,3.0,2.0,2–3 人小圈子一齊食,2,Budget-constrained low-involvement,2,Budget-constrained low-involvement,1,Budget-constrained low-involvement
+R009,Campus canteen,205.0,2,3,1.0,2.0,2.0,3.0,3.0,1.0,2–3 人小圈子一齊食,2,Budget-constrained low-involvement,2,Budget-constrained low-involvement,1,Budget-constrained low-involvement
+R010,Campus restaurant,2500.0,2,3,4.0,5.0,1.0,2.0,3.0,5.0,4 人或以上一大班人食,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R011,Fu Tai chain fast food,530.0,0,0,5.0,4.0,5.0,4.0,5.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R012,Fu Tai cafe / noodle / small shop,305.0,2,1,5.0,4.0,4.0,3.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R013,Fu Tai cafe / noodle / small shop,315.0,2,1,5.0,5.0,4.0,3.0,4.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R014,Fu Tai rice shop,630.0,0,2,3.0,4.0,3.0,3.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R015,Campus restaurant,2500.0,3,3,4.0,5.0,2.0,2.0,3.0,5.0,4 人或以上一大班人食,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R016,Fu Tai cafe / noodle / small shop,470.0,3,3,3.0,5.0,2.0,3.0,4.0,5.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R017,Fu Tai chain fast food,490.0,0,1,5.0,4.0,5.0,4.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R018,Campus canteen,500.0,1,1,4.0,4.0,5.0,5.0,3.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R019,Fu Tai cafe / noodle / small shop,345.0,2,3,4.0,4.0,3.0,1.0,4.0,4.0,2–3 人小圈子一齊食,0,High-budget experience-sensitive,1,High-budget experience-sensitive,-1,Noise
+R020,Campus canteen,190.0,2,3,2.0,2.0,2.0,3.0,3.0,2.0,2–3 人小圈子一齊食,2,Budget-constrained low-involvement,2,Budget-constrained low-involvement,1,Budget-constrained low-involvement
+R021,Campus restaurant,505.0,1,1,3.0,4.0,5.0,5.0,2.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R022,Fu Tai rice shop,505.0,0,0,5.0,4.0,5.0,2.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R023,Fu Tai rice shop,595.0,0,1,4.0,4.0,4.0,2.0,5.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R024,Fu Tai rice shop,585.0,1,3,5.0,5.0,3.0,4.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R025,Fu Tai cafe / noodle / small shop,920.0,3,1,3.0,5.0,4.0,4.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R026,Fu Tai chain fast food,275.0,1,3,4.0,4.0,4.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R027,Fu Tai chain fast food,750.0,0,2,4.0,4.0,4.0,3.0,3.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R028,Fu Tai rice shop,560.0,0,1,5.0,4.0,5.0,2.0,5.0,2.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R029,Campus canteen,500.0,1,1,4.0,4.0,5.0,5.0,3.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R030,Fu Tai chain fast food,225.0,0,3,5.0,4.0,4.0,4.0,4.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R031,Fu Tai cafe / noodle / small shop,540.0,3,3,3.0,5.0,1.0,2.0,4.0,4.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R032,Fu Tai cafe / noodle / small shop,320.0,1,3,4.0,4.0,3.0,2.0,3.0,4.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,0,Convenience-and-value oriented
+R034,Fu Tai chain fast food,255.0,0,3,5.0,4.0,4.0,4.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R035,Campus restaurant,2500.0,3,3,4.0,5.0,1.0,3.0,3.0,5.0,4 人或以上一大班人食,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R036,Campus restaurant,2500.0,3,3,4.0,4.0,1.0,2.0,3.0,5.0,4 人或以上一大班人食,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R038,Campus restaurant,625.0,0,2,5.0,5.0,4.0,4.0,5.0,5.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R039,Campus canteen,185.0,2,3,2.0,2.0,2.0,3.0,3.0,2.0,2–3 人小圈子一齊食,2,Budget-constrained low-involvement,2,Budget-constrained low-involvement,1,Budget-constrained low-involvement
+R040,Campus canteen,505.0,2,1,4.0,4.0,5.0,5.0,2.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R041,Campus canteen,190.0,2,3,2.0,1.0,2.0,3.0,3.0,2.0,2–3 人小圈子一齊食,2,Budget-constrained low-involvement,2,Budget-constrained low-involvement,1,Budget-constrained low-involvement
+R042,Fu Tai rice shop,2200.0,0,2,3.0,4.0,3.0,3.0,4.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R043,Fu Tai cafe / noodle / small shop,330.0,2,1,5.0,5.0,4.0,2.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R044,Campus canteen,230.0,0,1,4.0,4.0,4.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R045,Fu Tai chain fast food,230.0,1,3,5.0,4.0,3.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R046,Fu Tai rice shop,2200.0,0,2,3.0,4.0,3.0,4.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R047,Campus canteen,555.0,0,1,5.0,5.0,4.0,4.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R048,Fu Tai chain fast food,660.0,0,2,3.0,4.0,3.0,3.0,4.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R049,Campus canteen,245.0,0,1,3.0,4.0,4.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R050,Fu Tai cafe / noodle / small shop,515.0,3,3,3.0,5.0,1.0,2.0,5.0,5.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R051,Campus canteen,250.0,0,0,4.0,4.0,4.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R052,Campus restaurant,2500.0,3,3,5.0,4.0,1.0,2.0,3.0,5.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R053,Campus canteen,265.0,0,1,3.0,4.0,4.0,3.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R054,Fu Tai chain fast food,2000.0,0,2,4.0,4.0,3.0,3.0,4.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R055,Fu Tai rice shop,705.0,1,3,5.0,5.0,4.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R056,Fu Tai cafe / noodle / small shop,310.0,2,1,5.0,5.0,4.0,3.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R057,Fu Tai chain fast food,685.0,0,3,4.0,4.0,4.0,3.0,4.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R058,Fu Tai rice shop,535.0,0,1,5.0,4.0,5.0,5.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R059,Campus restaurant,500.0,2,1,4.0,4.0,5.0,5.0,4.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R060,Campus restaurant,2395.0,3,3,4.0,5.0,1.0,2.0,3.0,5.0,4 人或以上一大班人食,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R061,Fu Tai cafe / noodle / small shop,325.0,2,0,5.0,5.0,5.0,3.0,5.0,5.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R062,Fu Tai cafe / noodle / small shop,1015.0,3,2,3.0,5.0,4.0,4.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R063,Fu Tai rice shop,565.0,0,1,5.0,4.0,5.0,2.0,5.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R064,Fu Tai cafe / noodle / small shop,328.0,2,1,5.0,5.0,4.0,3.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R065,Fu Tai cafe / noodle / small shop,1090.0,3,0,3.0,5.0,4.0,4.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R066,Fu Tai chain fast food,485.0,0,0,5.0,4.0,4.0,4.0,5.0,3.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R067,Campus canteen,215.0,2,3,2.0,2.0,2.0,4.0,3.0,2.0,2–3 人小圈子一齊食,2,Budget-constrained low-involvement,2,Budget-constrained low-involvement,1,Budget-constrained low-involvement
+R069,Campus canteen,630.0,0,2,5.0,5.0,4.0,3.0,5.0,5.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R070,Fu Tai cafe / noodle / small shop,260.0,2,1,4.0,5.0,4.0,4.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R071,Campus canteen,565.0,0,2,5.0,5.0,4.0,4.0,4.0,5.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R072,Campus restaurant,2385.0,2,3,4.0,5.0,1.0,2.0,2.0,4.0,4 人或以上一大班人食,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R073,Fu Tai cafe / noodle / small shop,280.0,0,3,4.0,4.0,2.0,2.0,4.0,4.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,0,Convenience-and-value oriented
+R074,Campus canteen,190.0,2,3,2.0,1.0,2.0,3.0,4.0,1.0,2–3 人小圈子一齊食,2,Budget-constrained low-involvement,2,Budget-constrained low-involvement,1,Budget-constrained low-involvement
+R075,Fu Tai chain fast food,550.0,0,1,4.0,4.0,5.0,2.0,5.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R076,Fu Tai cafe / noodle / small shop,290.0,2,1,4.0,5.0,4.0,3.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R078,Fu Tai rice shop,600.0,0,2,3.0,3.0,3.0,3.0,4.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R079,Fu Tai rice shop,605.0,0,2,3.0,4.0,3.0,3.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R080,Fu Tai cafe / noodle / small shop,295.0,1,3,4.0,4.0,2.0,1.0,3.0,3.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,0,Convenience-and-value oriented
+R081,Fu Tai rice shop,620.0,1,2,3.0,4.0,4.0,3.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R082,Fu Tai rice shop,645.0,0,1,3.0,5.0,3.0,3.0,3.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R083,Fu Tai chain fast food,510.0,1,0,5.0,4.0,4.0,4.0,5.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R084,Fu Tai rice shop,580.0,0,1,5.0,4.0,5.0,2.0,5.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R085,Campus canteen,580.0,0,2,5.0,5.0,4.0,4.0,5.0,5.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R086,Campus canteen,210.0,2,3,3.0,3.0,2.0,2.0,3.0,2.0,2–3 人小圈子一齊食,2,Budget-constrained low-involvement,2,Budget-constrained low-involvement,1,Budget-constrained low-involvement
+R087,Fu Tai rice shop,475.0,0,1,4.0,4.0,4.0,5.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R088,Fu Tai rice shop,540.0,1,3,5.0,5.0,4.0,4.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R089,Campus canteen,295.0,1,0,3.0,4.0,4.0,3.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R090,Fu Tai rice shop,540.0,0,2,5.0,4.0,5.0,5.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R091,Campus canteen,505.0,2,1,4.0,4.0,5.0,5.0,3.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R092,Fu Tai rice shop,630.0,0,2,5.0,3.0,5.0,2.0,5.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R093,Fu Tai cafe / noodle / small shop,290.0,1,2,4.0,3.0,2.0,1.0,3.0,4.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,0,Convenience-and-value oriented
+R094,Campus canteen,255.0,0,1,3.0,5.0,5.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R095,Campus canteen,190.0,2,3,2.0,3.0,2.0,3.0,3.0,2.0,2–3 人小圈子一齊食,2,Budget-constrained low-involvement,2,Budget-constrained low-involvement,1,Budget-constrained low-involvement
+R096,Campus canteen,280.0,0,1,3.0,5.0,4.0,3.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R097,Campus canteen,280.0,0,1,2.0,3.0,4.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R098,Campus canteen,20.0,0,1,3.0,5.0,4.0,4.0,5.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,-1,Noise
+R099,Campus canteen,225.0,2,3,2.0,2.0,2.0,3.0,3.0,3.0,2–3 人小圈子一齊食,2,Budget-constrained low-involvement,2,Budget-constrained low-involvement,1,Budget-constrained low-involvement
+R100,Campus canteen,490.0,0,2,5.0,5.0,4.0,4.0,5.0,5.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R101,Fu Tai cafe / noodle / small shop,300.0,2,1,5.0,5.0,4.0,3.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R103,Fu Tai cafe / noodle / small shop,490.0,2,3,3.0,5.0,1.0,2.0,4.0,5.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R104,Fu Tai cafe / noodle / small shop,310.0,2,3,4.0,4.0,2.0,2.0,2.0,4.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,0,Convenience-and-value oriented
+R105,Fu Tai rice shop,530.0,0,1,5.0,4.0,5.0,5.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R106,Fu Tai chain fast food,230.0,2,3,5.0,4.0,4.0,4.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R107,Fu Tai chain fast food,655.0,0,2,4.0,5.0,3.0,3.0,4.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R108,Fu Tai cafe / noodle / small shop,1165.0,3,1,3.0,5.0,4.0,4.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R110,Fu Tai cafe / noodle / small shop,355.0,1,3,5.0,4.0,2.0,3.0,3.0,4.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,0,Convenience-and-value oriented
+R111,Campus canteen,195.0,2,3,2.0,1.0,2.0,3.0,3.0,2.0,2–3 人小圈子一齊食,2,Budget-constrained low-involvement,2,Budget-constrained low-involvement,1,Budget-constrained low-involvement
+R112,Fu Tai cafe / noodle / small shop,335.0,1,0,5.0,5.0,5.0,4.0,4.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R113,Fu Tai chain fast food,805.0,0,2,4.0,3.0,4.0,3.0,4.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R114,Campus canteen,245.0,0,1,2.0,4.0,4.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R115,Fu Tai rice shop,315.0,1,3,4.0,4.0,2.0,2.0,3.0,4.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,0,Convenience-and-value oriented
+R116,Fu Tai chain fast food,200.0,1,2,5.0,4.0,4.0,5.0,4.0,3.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R117,Fu Tai chain fast food,240.0,1,2,5.0,4.0,4.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R118,Fu Tai rice shop,,1,3,5.0,5.0,3.0,4.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R119,Fu Tai chain fast food,195.0,0,3,5.0,4.0,4.0,4.0,4.0,3.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R120,Fu Tai rice shop,640.0,0,1,5.0,4.0,5.0,2.0,5.0,4.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R121,Fu Tai cafe / noodle / small shop,20.0,3,3,3.0,5.0,1.0,2.0,4.0,5.0,2–3 人小圈子一齊食,0,High-budget experience-sensitive,0,Convenience-and-value oriented,-1,Noise
+R122,Fu Tai cafe / noodle / small shop,550.0,0,2,3.0,4.0,3.0,2.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R123,Fu Tai rice shop,635.0,0,3,3.0,3.0,3.0,2.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R124,Campus canteen,570.0,0,2,5.0,5.0,4.0,4.0,5.0,5.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R125,Fu Tai chain fast food,790.0,0,2,4.0,4.0,4.0,2.0,4.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R126,Campus canteen,180.0,2,3,2.0,1.0,2.0,3.0,3.0,2.0,2–3 人小圈子一齊食,2,Budget-constrained low-involvement,2,Budget-constrained low-involvement,1,Budget-constrained low-involvement
+R127,Fu Tai chain fast food,725.0,0,2,4.0,4.0,4.0,3.0,4.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R128,Fu Tai chain fast food,215.0,1,3,5.0,4.0,3.0,4.0,4.0,3.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R129,Fu Tai rice shop,465.0,0,1,5.0,4.0,5.0,5.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R130,Campus canteen,270.0,0,1,2.0,4.0,5.0,4.0,5.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R131,Fu Tai rice shop,510.0,0,1,5.0,4.0,5.0,5.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R132,Fu Tai cafe / noodle / small shop,,3,1,3.0,5.0,4.0,4.0,4.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R133,Fu Tai rice shop,585.0,1,3,5.0,4.0,4.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R135,Fu Tai chain fast food,660.0,0,2,4.0,3.0,3.0,3.0,4.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R136,Campus canteen,250.0,1,1,2.0,4.0,4.0,4.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R138,Fu Tai chain fast food,500.0,0,0,5.0,4.0,4.0,4.0,4.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R139,Fu Tai rice shop,655.0,1,3,5.0,5.0,4.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R140,Fu Tai rice shop,570.0,0,2,3.0,4.0,3.0,3.0,4.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R141,Fu Tai rice shop,595.0,0,2,4.0,4.0,2.0,3.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R142,Fu Tai cafe / noodle / small shop,280.0,2,0,5.0,5.0,4.0,3.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R143,Campus canteen,475.0,1,1,4.0,4.0,5.0,5.0,3.0,3.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R144,Campus restaurant,2455.0,3,3,4.0,5.0,1.0,2.0,2.0,5.0,4 人或以上一大班人食,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R145,Fu Tai rice shop,585.0,1,0,5.0,4.0,5.0,2.0,5.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R146,Fu Tai chain fast food,705.0,0,2,4.0,4.0,4.0,2.0,4.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R147,Fu Tai chain fast food,205.0,1,3,5.0,3.0,5.0,3.0,4.0,3.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R148,Fu Tai chain fast food,530.0,0,0,5.0,4.0,4.0,4.0,5.0,4.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R149,Fu Tai cafe / noodle / small shop,495.0,3,3,3.0,5.0,2.0,1.0,4.0,5.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R150,Campus canteen,500.0,1,0,4.0,4.0,5.0,5.0,3.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R151,Fu Tai rice shop,545.0,0,1,5.0,4.0,5.0,5.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R152,Fu Tai rice shop,475.0,0,1,4.0,4.0,5.0,5.0,4.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R153,Fu Tai cafe / noodle / small shop,990.0,3,0,3.0,5.0,4.0,5.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R154,Fu Tai rice shop,620.0,0,1,5.0,4.0,5.0,2.0,5.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R155,Fu Tai chain fast food,735.0,0,2,4.0,4.0,4.0,3.0,4.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R156,Campus restaurant,2310.0,3,3,4.0,5.0,1.0,2.0,2.0,5.0,4 人或以上一大班人食,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R158,Campus canteen,270.0,0,1,2.0,4.0,5.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R159,Campus canteen,555.0,0,2,5.0,4.0,4.0,4.0,5.0,5.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R160,Fu Tai cafe / noodle / small shop,1020.0,3,1,3.0,5.0,4.0,4.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R161,Campus canteen,240.0,0,1,3.0,5.0,4.0,4.0,5.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R162,Fu Tai chain fast food,450.0,0,0,5.0,3.0,3.0,4.0,5.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R164,Fu Tai cafe / noodle / small shop,475.0,3,3,3.0,5.0,1.0,3.0,4.0,5.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R165,Fu Tai rice shop,,1,3,5.0,5.0,5.0,4.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R166,Campus restaurant,2500.0,3,3,3.0,5.0,1.0,2.0,3.0,5.0,4 人或以上一大班人食,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R167,Fu Tai rice shop,405.0,3,3,3.0,5.0,2.0,2.0,4.0,5.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R168,Campus canteen,595.0,0,2,5.0,5.0,4.0,4.0,5.0,5.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R169,Fu Tai rice shop,610.0,1,3,5.0,5.0,4.0,5.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R170,Fu Tai rice shop,280.0,1,3,5.0,3.0,5.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R171,Fu Tai chain fast food,595.0,1,3,5.0,5.0,4.0,4.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R172,Fu Tai cafe / noodle / small shop,315.0,1,2,4.0,4.0,2.0,2.0,3.0,4.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,0,Convenience-and-value oriented
+R173,Fu Tai chain fast food,740.0,0,2,4.0,4.0,4.0,4.0,5.0,4.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R174,Campus canteen,255.0,0,1,3.0,4.0,4.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R176,Campus canteen,195.0,2,3,2.0,2.0,1.0,3.0,3.0,2.0,2–3 人小圈子一齊食,2,Budget-constrained low-involvement,2,Budget-constrained low-involvement,1,Budget-constrained low-involvement
+R177,Fu Tai rice shop,610.0,0,1,4.0,4.0,5.0,1.0,5.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R178,Fu Tai chain fast food,295.0,1,3,5.0,4.0,4.0,4.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R179,Fu Tai cafe / noodle / small shop,315.0,2,1,4.0,5.0,5.0,3.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R180,Fu Tai chain fast food,460.0,0,1,5.0,4.0,4.0,4.0,5.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R181,Fu Tai chain fast food,,0,2,5.0,4.0,5.0,3.0,4.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R182,Fu Tai chain fast food,205.0,1,3,5.0,4.0,4.0,4.0,4.0,3.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R183,Campus canteen,630.0,1,2,5.0,5.0,4.0,4.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R185,Campus canteen,180.0,2,3,1.0,2.0,2.0,2.0,3.0,1.0,2–3 人小圈子一齊食,2,Budget-constrained low-involvement,2,Budget-constrained low-involvement,1,Budget-constrained low-involvement
+R186,Fu Tai cafe / noodle / small shop,455.0,3,3,2.0,5.0,1.0,2.0,4.0,5.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R187,Campus restaurant,2500.0,3,3,4.0,5.0,1.0,3.0,3.0,5.0,4 人或以上一大班人食,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R188,Fu Tai cafe / noodle / small shop,315.0,1,2,4.0,4.0,2.0,2.0,3.0,4.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,0,Convenience-and-value oriented
+R189,Fu Tai rice shop,565.0,0,3,3.0,4.0,3.0,3.0,3.0,4.0,4 人或以上一大班人食,0,High-budget experience-sensitive,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R190,Campus canteen,225.0,2,2,2.0,2.0,2.0,3.0,2.0,2.0,2–3 人小圈子一齊食,2,Budget-constrained low-involvement,2,Budget-constrained low-involvement,1,Budget-constrained low-involvement
+R191,Fu Tai rice shop,565.0,0,2,3.0,4.0,3.0,2.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R192,Fu Tai chain fast food,750.0,0,2,4.0,4.0,4.0,3.0,4.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R193,Fu Tai cafe / noodle / small shop,315.0,1,3,4.0,4.0,2.0,2.0,3.0,4.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,0,Convenience-and-value oriented
+R194,Fu Tai chain fast food,230.0,1,3,5.0,4.0,4.0,4.0,5.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R195,Campus canteen,625.0,0,2,5.0,5.0,3.0,4.0,5.0,5.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R196,Fu Tai rice shop,675.0,0,3,5.0,5.0,4.0,3.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R197,Fu Tai chain fast food,585.0,0,0,5.0,4.0,3.0,4.0,4.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R198,Campus restaurant,2500.0,3,3,4.0,5.0,1.0,2.0,3.0,5.0,4 人或以上一大班人食,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R199,Fu Tai chain fast food,205.0,1,3,5.0,3.0,4.0,5.0,4.0,3.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R200,Campus canteen,225.0,2,3,2.0,2.0,2.0,3.0,3.0,2.0,2–3 人小圈子一齊食,2,Budget-constrained low-involvement,2,Budget-constrained low-involvement,1,Budget-constrained low-involvement
+R201,Fu Tai chain fast food,215.0,1,3,5.0,4.0,3.0,4.0,4.0,3.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R202,Fu Tai cafe / noodle / small shop,315.0,1,3,5.0,3.0,3.0,2.0,3.0,4.0,4 人或以上一大班人食,0,High-budget experience-sensitive,1,High-budget experience-sensitive,0,Convenience-and-value oriented
+R203,Fu Tai cafe / noodle / small shop,505.0,0,0,5.0,4.0,4.0,4.0,5.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R204,Fu Tai cafe / noodle / small shop,520.0,3,3,3.0,5.0,1.0,2.0,4.0,5.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R205,Fu Tai rice shop,670.0,0,2,3.0,3.0,3.0,3.0,4.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R207,Campus restaurant,2500.0,3,3,4.0,5.0,2.0,2.0,3.0,5.0,4 人或以上一大班人食,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R208,Campus canteen,620.0,0,2,5.0,5.0,5.0,4.0,5.0,4.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R209,Fu Tai chain fast food,655.0,1,2,3.0,4.0,3.0,3.0,4.0,3.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R210,Fu Tai cafe / noodle / small shop,,3,1,3.0,5.0,4.0,4.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R212,Fu Tai cafe / noodle / small shop,980.0,3,2,3.0,5.0,4.0,4.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R213,Fu Tai chain fast food,255.0,1,3,5.0,4.0,4.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R214,Fu Tai cafe / noodle / small shop,340.0,1,3,4.0,4.0,2.0,2.0,3.0,4.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,0,Convenience-and-value oriented
+R215,Campus canteen,640.0,0,2,5.0,5.0,4.0,4.0,5.0,5.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R216,Fu Tai chain fast food,250.0,2,3,5.0,3.0,4.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R217,Fu Tai cafe / noodle / small shop,915.0,3,1,4.0,5.0,4.0,4.0,5.0,5.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R218,Fu Tai chain fast food,190.0,2,3,5.0,4.0,4.0,4.0,5.0,3.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R219,Campus canteen,260.0,0,1,3.0,4.0,4.0,4.0,5.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R221,Fu Tai chain fast food,535.0,0,0,5.0,4.0,5.0,5.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R222,Fu Tai rice shop,490.0,0,1,5.0,4.0,5.0,5.0,5.0,5.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R223,Fu Tai cafe / noodle / small shop,295.0,2,3,4.0,4.0,2.0,3.0,3.0,4.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,0,Convenience-and-value oriented
+R224,Campus restaurant,635.0,0,2,5.0,5.0,4.0,4.0,5.0,5.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R225,Fu Tai rice shop,670.0,1,3,5.0,5.0,4.0,4.0,4.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R226,Fu Tai rice shop,590.0,1,3,5.0,5.0,3.0,5.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R227,Fu Tai rice shop,485.0,0,1,5.0,4.0,5.0,5.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R228,Campus restaurant,2500.0,3,3,4.0,5.0,1.0,2.0,3.0,5.0,4 人或以上一大班人食,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R229,Fu Tai chain fast food,210.0,1,2,5.0,4.0,5.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R230,Campus canteen,565.0,1,1,3.0,4.0,4.0,5.0,3.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R231,Fu Tai rice shop,535.0,1,3,5.0,5.0,4.0,5.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R232,Fu Tai cafe / noodle / small shop,620.0,0,1,5.0,4.0,5.0,2.0,5.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R233,Fu Tai cafe / noodle / small shop,335.0,2,0,5.0,5.0,5.0,3.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R234,Campus restaurant,210.0,2,3,3.0,2.0,2.0,3.0,4.0,3.0,2–3 人小圈子一齊食,2,Budget-constrained low-involvement,2,Budget-constrained low-involvement,1,Budget-constrained low-involvement
+R235,Fu Tai cafe / noodle / small shop,2000.0,3,3,3.0,5.0,1.0,2.0,4.0,5.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R236,Fu Tai rice shop,670.0,1,2,3.0,4.0,3.0,3.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R237,Fu Tai cafe / noodle / small shop,315.0,3,1,5.0,5.0,4.0,3.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R238,Fu Tai chain fast food,555.0,0,0,5.0,4.0,5.0,4.0,5.0,3.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R239,Campus canteen,575.0,1,1,5.0,4.0,5.0,5.0,3.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R240,Fu Tai cafe / noodle / small shop,275.0,2,1,5.0,5.0,4.0,3.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R241,Fu Tai chain fast food,273.0,1,3,5.0,4.0,4.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R242,Campus canteen,175.0,2,3,2.0,2.0,1.0,3.0,3.0,2.0,2–3 人小圈子一齊食,2,Budget-constrained low-involvement,2,Budget-constrained low-involvement,1,Budget-constrained low-involvement
+R243,Fu Tai cafe / noodle / small shop,20.0,2,0,5.0,5.0,4.0,3.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,-1,Noise
+R244,Fu Tai cafe / noodle / small shop,295.0,2,1,5.0,5.0,5.0,3.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R245,Fu Tai chain fast food,1105.0,3,1,3.0,5.0,4.0,4.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R246,Campus canteen,190.0,3,3,3.0,2.0,3.0,3.0,4.0,2.0,2–3 人小圈子一齊食,2,Budget-constrained low-involvement,2,Budget-constrained low-involvement,1,Budget-constrained low-involvement
+R247,Fu Tai chain fast food,590.0,0,2,4.0,4.0,4.0,4.0,5.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R248,Campus restaurant,2230.0,3,3,3.0,5.0,1.0,2.0,3.0,5.0,4 人或以上一大班人食,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R249,Fu Tai chain fast food,195.0,1,2,5.0,4.0,5.0,4.0,5.0,3.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R250,Campus canteen,610.0,0,2,5.0,5.0,4.0,4.0,5.0,5.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R251,Fu Tai cafe / noodle / small shop,310.0,2,0,5.0,5.0,4.0,3.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R252,Campus canteen,20.0,1,1,5.0,4.0,4.0,5.0,3.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,-1,Noise
+R253,Campus restaurant,2500.0,3,3,5.0,5.0,1.0,2.0,3.0,5.0,4 人或以上一大班人食,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R254,Fu Tai cafe / noodle / small shop,970.0,3,1,3.0,5.0,4.0,4.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R255,Campus canteen,640.0,0,2,5.0,5.0,5.0,3.0,5.0,5.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R256,Campus restaurant,220.0,2,3,2.0,2.0,1.0,2.0,3.0,2.0,2–3 人小圈子一齊食,2,Budget-constrained low-involvement,2,Budget-constrained low-involvement,1,Budget-constrained low-involvement
+R257,Fu Tai chain fast food,230.0,1,3,5.0,4.0,4.0,4.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R258,Fu Tai cafe / noodle / small shop,270.0,2,3,5.0,4.0,2.0,2.0,3.0,4.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,0,Convenience-and-value oriented
+R259,Fu Tai chain fast food,580.0,0,0,5.0,4.0,4.0,4.0,5.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R260,Fu Tai rice shop,635.0,1,2,5.0,5.0,4.0,4.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R261,Campus canteen,2000.0,0,1,3.0,5.0,3.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,-1,Noise
+R262,Fu Tai cafe / noodle / small shop,655.0,0,1,5.0,4.0,4.0,2.0,5.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R263,Campus canteen,550.0,1,1,3.0,4.0,5.0,4.0,3.0,2.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R264,Fu Tai rice shop,655.0,1,3,5.0,5.0,4.0,4.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R265,Fu Tai chain fast food,240.0,0,3,5.0,4.0,4.0,4.0,4.0,4.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R266,Campus canteen,605.0,0,2,5.0,5.0,4.0,4.0,5.0,5.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R267,Fu Tai chain fast food,715.0,0,2,4.0,3.0,4.0,4.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R268,Campus canteen,225.0,2,3,2.0,2.0,2.0,3.0,3.0,2.0,4 人或以上一大班人食,2,Budget-constrained low-involvement,2,Budget-constrained low-involvement,1,Budget-constrained low-involvement
+R269,Fu Tai rice shop,500.0,0,1,5.0,4.0,5.0,5.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R270,Campus canteen,250.0,1,1,3.0,4.0,4.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R271,Fu Tai cafe / noodle / small shop,1185.0,3,1,3.0,4.0,4.0,5.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R272,Fu Tai chain fast food,275.0,1,3,5.0,5.0,4.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R273,Fu Tai cafe / noodle / small shop,465.0,3,3,3.0,5.0,1.0,3.0,4.0,5.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R274,Campus restaurant,2500.0,3,3,3.0,5.0,1.0,2.0,3.0,5.0,4 人或以上一大班人食,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R275,Campus canteen,240.0,1,1,3.0,4.0,5.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R277,Campus canteen,540.0,1,1,5.0,4.0,4.0,5.0,3.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R278,Fu Tai cafe / noodle / small shop,1110.0,3,1,3.0,5.0,5.0,4.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R279,Fu Tai rice shop,490.0,0,1,5.0,4.0,5.0,5.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R280,Fu Tai cafe / noodle / small shop,265.0,1,3,4.0,4.0,2.0,3.0,3.0,4.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,0,Convenience-and-value oriented
+R281,Campus canteen,595.0,0,2,4.0,5.0,4.0,5.0,5.0,5.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R282,Fu Tai chain fast food,600.0,1,3,5.0,5.0,4.0,4.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R283,Campus canteen,265.0,0,1,3.0,4.0,4.0,3.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R284,Fu Tai cafe / noodle / small shop,275.0,2,1,5.0,5.0,4.0,3.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R285,Fu Tai rice shop,587.0,0,1,5.0,4.0,5.0,2.0,5.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R286,Fu Tai cafe / noodle / small shop,20.0,0,2,3.0,4.0,3.0,3.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,-1,Noise
+R287,Fu Tai chain fast food,240.0,1,3,5.0,4.0,4.0,3.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R288,Fu Tai chain fast food,520.0,0,0,5.0,4.0,5.0,3.0,5.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R289,Campus canteen,545.0,1,3,4.0,5.0,5.0,4.0,5.0,5.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R290,Campus canteen,255.0,0,1,3.0,4.0,4.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R291,Fu Tai chain fast food,490.0,0,1,5.0,4.0,4.0,4.0,5.0,4.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R292,Fu Tai chain fast food,675.0,0,2,4.0,4.0,4.0,3.0,5.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R293,Fu Tai chain fast food,660.0,0,2,5.0,4.0,3.0,3.0,4.0,3.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R294,Fu Tai rice shop,545.0,0,3,5.0,4.0,4.0,5.0,4.0,4.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R295,Fu Tai cafe / noodle / small shop,20.0,2,1,5.0,5.0,4.0,3.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,-1,Noise
+R297,Fu Tai chain fast food,715.0,0,2,4.0,4.0,4.0,3.0,4.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R298,Fu Tai cafe / noodle / small shop,1065.0,3,1,2.0,4.0,3.0,4.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R299,Campus canteen,535.0,0,2,5.0,5.0,4.0,4.0,5.0,5.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R300,Fu Tai cafe / noodle / small shop,325.0,1,3,4.0,4.0,2.0,2.0,3.0,4.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,0,Convenience-and-value oriented
+R301,Fu Tai rice shop,670.0,1,1,5.0,3.0,5.0,2.0,5.0,2.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R302,Fu Tai rice shop,570.0,0,2,4.0,4.0,3.0,3.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R303,Fu Tai rice shop,560.0,0,0,4.0,3.0,5.0,5.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R304,Campus canteen,255.0,0,1,4.0,4.0,5.0,4.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R305,Fu Tai rice shop,580.0,0,1,5.0,4.0,5.0,2.0,4.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R306,Campus canteen,565.0,0,2,5.0,4.0,4.0,4.0,5.0,5.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R307,Fu Tai rice shop,515.0,0,1,5.0,3.0,5.0,5.0,4.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R308,Fu Tai chain fast food,270.0,1,3,5.0,4.0,3.0,3.0,5.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R309,Fu Tai rice shop,210.0,1,3,5.0,4.0,4.0,4.0,4.0,3.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R310,Campus canteen,265.0,0,1,3.0,4.0,5.0,4.0,4.0,4.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R311,Campus canteen,190.0,2,3,2.0,2.0,2.0,3.0,3.0,2.0,2–3 人小圈子一齊食,2,Budget-constrained low-involvement,2,Budget-constrained low-involvement,1,Budget-constrained low-involvement
+R312,Fu Tai cafe / noodle / small shop,300.0,1,3,4.0,4.0,2.0,2.0,3.0,4.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,0,Convenience-and-value oriented
+R314,Fu Tai rice shop,620.0,1,3,5.0,4.0,4.0,4.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R315,Fu Tai chain fast food,520.0,0,0,5.0,4.0,4.0,4.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R316,Fu Tai chain fast food,575.0,0,0,4.0,4.0,4.0,4.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R317,Campus restaurant,2500.0,3,2,4.0,5.0,1.0,2.0,3.0,5.0,4 人或以上一大班人食,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R318,Fu Tai chain fast food,545.0,0,0,5.0,5.0,5.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R319,Fu Tai chain fast food,245.0,1,3,5.0,4.0,4.0,5.0,5.0,4.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R320,Fu Tai cafe / noodle / small shop,435.0,3,3,3.0,5.0,1.0,2.0,4.0,5.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R321,Fu Tai cafe / noodle / small shop,305.0,2,0,5.0,4.0,4.0,3.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R322,Fu Tai cafe / noodle / small shop,280.0,2,2,5.0,5.0,3.0,3.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R323,Fu Tai cafe / noodle / small shop,285.0,2,1,5.0,5.0,3.0,3.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R324,Fu Tai cafe / noodle / small shop,495.0,3,2,3.0,5.0,1.0,2.0,4.0,5.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R325,Campus canteen,265.0,0,1,4.0,4.0,4.0,4.0,5.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R326,Fu Tai chain fast food,175.0,0,2,5.0,4.0,4.0,4.0,3.0,3.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R327,Campus canteen,260.0,0,2,3.0,4.0,4.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R328,Campus canteen,655.0,0,2,5.0,5.0,4.0,4.0,5.0,4.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R329,Campus restaurant,2500.0,3,3,4.0,5.0,1.0,2.0,2.0,5.0,4 人或以上一大班人食,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R330,Fu Tai rice shop,610.0,0,1,5.0,4.0,5.0,2.0,5.0,2.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R331,Fu Tai cafe / noodle / small shop,240.0,1,2,5.0,4.0,5.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R332,Fu Tai rice shop,20.0,0,0,5.0,5.0,5.0,4.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,-1,Noise
+R333,Campus canteen,240.0,0,1,3.0,4.0,3.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R334,Fu Tai chain fast food,480.0,0,0,5.0,4.0,4.0,4.0,5.0,3.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R335,Fu Tai rice shop,530.0,0,0,5.0,3.0,5.0,5.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R336,Fu Tai chain fast food,560.0,0,0,5.0,4.0,4.0,4.0,5.0,3.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R337,Campus canteen,245.0,1,1,3.0,4.0,4.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R338,Fu Tai chain fast food,210.0,1,2,5.0,5.0,4.0,4.0,4.0,3.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R339,Fu Tai chain fast food,715.0,0,2,4.0,5.0,4.0,2.0,5.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R340,Campus restaurant,2500.0,3,3,4.0,4.0,1.0,2.0,3.0,5.0,4 人或以上一大班人食,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R341,Fu Tai cafe / noodle / small shop,320.0,2,1,5.0,5.0,4.0,3.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R342,Fu Tai rice shop,520.0,0,1,5.0,5.0,5.0,5.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R343,Fu Tai rice shop,610.0,0,1,5.0,5.0,4.0,2.0,5.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R344,Fu Tai cafe / noodle / small shop,580.0,3,3,4.0,5.0,1.0,2.0,4.0,4.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R345,Fu Tai chain fast food,485.0,1,0,5.0,4.0,4.0,5.0,5.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R346,Fu Tai rice shop,595.0,0,1,5.0,4.0,5.0,2.0,5.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R347,Campus restaurant,2500.0,2,3,4.0,5.0,1.0,2.0,4.0,5.0,4 人或以上一大班人食,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R348,Fu Tai cafe / noodle / small shop,340.0,1,3,4.0,5.0,2.0,2.0,3.0,3.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,0,Convenience-and-value oriented
+R349,Fu Tai chain fast food,700.0,0,2,4.0,4.0,4.0,3.0,4.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R350,Fu Tai cafe / noodle / small shop,555.0,1,3,5.0,5.0,5.0,4.0,3.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R351,Campus canteen,500.0,0,2,5.0,5.0,4.0,4.0,5.0,5.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R352,Fu Tai rice shop,320.0,2,1,5.0,5.0,4.0,3.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R353,Campus canteen,200.0,2,3,1.0,3.0,2.0,4.0,3.0,2.0,2–3 人小圈子一齊食,2,Budget-constrained low-involvement,2,Budget-constrained low-involvement,1,Budget-constrained low-involvement
+R354,Fu Tai cafe / noodle / small shop,275.0,2,1,5.0,5.0,4.0,3.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R355,Campus canteen,195.0,2,3,1.0,1.0,2.0,3.0,4.0,2.0,2–3 人小圈子一齊食,2,Budget-constrained low-involvement,2,Budget-constrained low-involvement,1,Budget-constrained low-involvement
+R358,Fu Tai rice shop,565.0,0,1,5.0,4.0,5.0,2.0,5.0,2.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R359,Campus canteen,545.0,1,1,5.0,5.0,4.0,4.0,4.0,5.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R360,Fu Tai rice shop,20.0,0,1,5.0,4.0,5.0,5.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,-1,Noise
+R362,Fu Tai rice shop,655.0,0,2,3.0,4.0,3.0,3.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R363,Fu Tai rice shop,635.0,1,3,5.0,5.0,4.0,4.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R364,Fu Tai cafe / noodle / small shop,1040.0,3,1,3.0,5.0,4.0,3.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R365,Fu Tai chain fast food,210.0,1,3,4.0,4.0,4.0,3.0,4.0,2.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R366,Fu Tai rice shop,555.0,0,1,3.0,4.0,2.0,3.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R367,Fu Tai cafe / noodle / small shop,430.0,3,3,3.0,5.0,1.0,2.0,4.0,5.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R368,Fu Tai cafe / noodle / small shop,290.0,2,0,5.0,5.0,4.0,3.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R369,Fu Tai cafe / noodle / small shop,300.0,1,3,4.0,4.0,2.0,2.0,3.0,5.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,0,Convenience-and-value oriented
+R370,Campus canteen,500.0,1,1,4.0,4.0,4.0,5.0,3.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R371,Fu Tai chain fast food,,1,3,5.0,4.0,4.0,4.0,4.0,3.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R372,Fu Tai cafe / noodle / small shop,315.0,1,3,4.0,4.0,2.0,2.0,2.0,4.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,0,Convenience-and-value oriented
+R373,Campus canteen,500.0,0,2,4.0,4.0,5.0,5.0,3.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R375,Fu Tai cafe / noodle / small shop,665.0,1,1,5.0,3.0,5.0,2.0,5.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R376,Campus canteen,200.0,2,2,2.0,2.0,1.0,3.0,4.0,2.0,2–3 人小圈子一齊食,2,Budget-constrained low-involvement,2,Budget-constrained low-involvement,1,Budget-constrained low-involvement
+R377,Fu Tai cafe / noodle / small shop,500.0,3,3,3.0,5.0,1.0,2.0,4.0,5.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R378,Fu Tai rice shop,690.0,0,2,4.0,4.0,5.0,4.0,4.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R379,Fu Tai chain fast food,670.0,0,2,4.0,4.0,4.0,3.0,3.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R380,Campus canteen,200.0,2,3,2.0,2.0,2.0,2.0,3.0,1.0,2–3 人小圈子一齊食,2,Budget-constrained low-involvement,2,Budget-constrained low-involvement,1,Budget-constrained low-involvement
+R381,Fu Tai chain fast food,500.0,0,0,5.0,5.0,4.0,3.0,5.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R382,Fu Tai chain fast food,690.0,0,2,4.0,4.0,3.0,3.0,4.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R383,Fu Tai chain fast food,240.0,1,3,4.0,4.0,3.0,4.0,5.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R384,Fu Tai rice shop,500.0,0,1,4.0,5.0,5.0,5.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R385,Fu Tai chain fast food,240.0,1,3,5.0,4.0,3.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R386,Fu Tai cafe / noodle / small shop,560.0,3,2,2.0,5.0,1.0,3.0,4.0,5.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R387,Fu Tai chain fast food,630.0,0,3,5.0,4.0,4.0,3.0,4.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R388,Fu Tai rice shop,630.0,1,3,4.0,5.0,4.0,4.0,4.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R389,Fu Tai rice shop,565.0,0,1,5.0,4.0,5.0,2.0,5.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R390,Fu Tai rice shop,625.0,0,2,4.0,4.0,3.0,3.0,4.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R391,Campus canteen,270.0,0,1,4.0,4.0,3.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R393,Fu Tai chain fast food,510.0,0,0,5.0,4.0,4.0,5.0,5.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R394,Fu Tai rice shop,680.0,0,2,3.0,4.0,3.0,3.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R395,Fu Tai rice shop,505.0,0,1,5.0,4.0,5.0,5.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R396,Fu Tai chain fast food,190.0,1,3,5.0,4.0,4.0,5.0,4.0,4.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R397,Fu Tai rice shop,580.0,1,1,5.0,4.0,5.0,5.0,5.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R398,Campus canteen,290.0,0,2,3.0,3.0,4.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R399,Fu Tai rice shop,535.0,0,2,3.0,4.0,3.0,3.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R400,Fu Tai cafe / noodle / small shop,515.0,3,3,2.0,5.0,1.0,1.0,3.0,5.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R401,Campus canteen,580.0,0,2,5.0,5.0,4.0,4.0,4.0,5.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R402,Fu Tai rice shop,535.0,0,2,3.0,4.0,3.0,3.0,4.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R403,Campus restaurant,2496.0,3,3,4.0,5.0,1.0,2.0,3.0,5.0,4 人或以上一大班人食,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R404,Fu Tai cafe / noodle / small shop,535.0,3,3,3.0,5.0,1.0,2.0,4.0,5.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R405,Fu Tai chain fast food,230.0,1,3,5.0,4.0,4.0,4.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R406,Fu Tai chain fast food,2000.0,0,2,4.0,4.0,4.0,3.0,4.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R407,Fu Tai chain fast food,230.0,0,3,5.0,4.0,4.0,3.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R408,Campus canteen,610.0,0,2,5.0,5.0,4.0,4.0,5.0,4.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R409,Fu Tai rice shop,485.0,0,1,5.0,4.0,5.0,5.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R410,Fu Tai cafe / noodle / small shop,305.0,2,0,5.0,4.0,4.0,3.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R411,Campus canteen,525.0,0,2,4.0,4.0,4.0,4.0,5.0,5.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R412,Fu Tai rice shop,445.0,0,1,5.0,4.0,5.0,5.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R413,Campus canteen,510.0,1,1,4.0,4.0,5.0,5.0,3.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R414,Fu Tai cafe / noodle / small shop,1045.0,3,0,3.0,4.0,3.0,4.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R416,Fu Tai rice shop,590.0,1,2,5.0,4.0,5.0,1.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R417,Fu Tai chain fast food,245.0,1,2,5.0,4.0,5.0,4.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R418,Campus canteen,240.0,0,1,3.0,5.0,4.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R419,Fu Tai cafe / noodle / small shop,320.0,1,3,4.0,3.0,2.0,2.0,3.0,4.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,0,Convenience-and-value oriented
+R420,Campus restaurant,2482.0,3,3,4.0,5.0,1.0,2.0,3.0,5.0,4 人或以上一大班人食,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R421,Campus canteen,195.0,2,2,2.0,2.0,2.0,3.0,3.0,2.0,2–3 人小圈子一齊食,2,Budget-constrained low-involvement,2,Budget-constrained low-involvement,1,Budget-constrained low-involvement
+R422,Fu Tai cafe / noodle / small shop,260.0,1,3,4.0,4.0,1.0,2.0,3.0,4.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,0,Convenience-and-value oriented
+R423,Campus restaurant,2500.0,3,3,4.0,5.0,1.0,2.0,3.0,5.0,4 人或以上一大班人食,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R424,Fu Tai cafe / noodle / small shop,575.0,3,2,3.0,5.0,1.0,2.0,4.0,5.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R425,Fu Tai rice shop,580.0,0,1,5.0,4.0,5.0,2.0,5.0,3.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R427,Fu Tai rice shop,685.0,0,2,3.0,4.0,3.0,4.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R428,Fu Tai rice shop,535.0,0,3,4.0,5.0,5.0,4.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R429,Campus canteen,500.0,1,1,5.0,4.0,5.0,5.0,3.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R430,Fu Tai rice shop,550.0,1,2,3.0,4.0,4.0,3.0,4.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R431,Fu Tai rice shop,525.0,0,1,5.0,3.0,5.0,1.0,5.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R432,Fu Tai rice shop,475.0,0,2,3.0,4.0,3.0,3.0,4.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R433,Fu Tai rice shop,440.0,0,1,5.0,4.0,5.0,5.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R434,Fu Tai cafe / noodle / small shop,1125.0,3,1,3.0,5.0,4.0,3.0,4.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R435,Fu Tai rice shop,520.0,0,2,3.0,4.0,4.0,3.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R436,Fu Tai rice shop,565.0,0,3,3.0,4.0,3.0,3.0,4.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R438,Fu Tai rice shop,655.0,0,1,5.0,4.0,5.0,2.0,5.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R439,Fu Tai cafe / noodle / small shop,345.0,2,1,4.0,5.0,5.0,3.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R440,Campus canteen,260.0,0,2,3.0,4.0,4.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R442,Fu Tai chain fast food,650.0,0,2,4.0,3.0,4.0,3.0,4.0,3.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R443,Fu Tai rice shop,490.0,0,0,5.0,3.0,5.0,5.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R444,Fu Tai cafe / noodle / small shop,290.0,2,1,5.0,5.0,5.0,3.0,5.0,5.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R445,Campus canteen,240.0,0,1,3.0,4.0,4.0,4.0,5.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R446,Fu Tai chain fast food,205.0,1,3,5.0,4.0,5.0,4.0,4.0,3.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R447,Fu Tai chain fast food,210.0,1,3,5.0,4.0,4.0,4.0,4.0,3.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R448,Fu Tai cafe / noodle / small shop,260.0,1,2,5.0,4.0,2.0,2.0,3.0,4.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,0,Convenience-and-value oriented
+R449,Fu Tai cafe / noodle / small shop,435.0,3,2,3.0,5.0,1.0,2.0,4.0,5.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R450,Fu Tai cafe / noodle / small shop,1075.0,3,1,3.0,5.0,4.0,4.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R451,Fu Tai cafe / noodle / small shop,1060.0,2,1,3.0,5.0,4.0,5.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R453,Fu Tai chain fast food,480.0,3,3,3.0,5.0,1.0,2.0,4.0,5.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R454,Fu Tai rice shop,580.0,0,2,2.0,4.0,3.0,3.0,3.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R456,Fu Tai cafe / noodle / small shop,440.0,3,3,4.0,5.0,1.0,2.0,4.0,5.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R460,Campus restaurant,2245.0,3,3,4.0,4.0,1.0,2.0,3.0,5.0,4 人或以上一大班人食,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R461,Campus canteen,185.0,2,3,2.0,2.0,2.0,3.0,3.0,3.0,2–3 人小圈子一齊食,2,Budget-constrained low-involvement,2,Budget-constrained low-involvement,1,Budget-constrained low-involvement
+R462,Fu Tai rice shop,625.0,0,1,5.0,4.0,5.0,2.0,5.0,2.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R464,Fu Tai chain fast food,530.0,0,0,5.0,4.0,3.0,4.0,5.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R465,Fu Tai chain fast food,620.0,0,2,4.0,4.0,4.0,3.0,4.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R466,Fu Tai chain fast food,275.0,1,3,5.0,4.0,3.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R467,Campus restaurant,2360.0,3,3,4.0,5.0,1.0,2.0,3.0,5.0,4 人或以上一大班人食,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R468,Campus canteen,195.0,2,3,2.0,1.0,2.0,3.0,2.0,2.0,2–3 人小圈子一齊食,2,Budget-constrained low-involvement,2,Budget-constrained low-involvement,1,Budget-constrained low-involvement
+R469,Fu Tai chain fast food,480.0,0,0,5.0,4.0,4.0,4.0,4.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R470,Fu Tai rice shop,615.0,0,1,5.0,4.0,5.0,2.0,5.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R471,Fu Tai cafe / noodle / small shop,1030.0,3,1,2.0,5.0,4.0,4.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R472,Campus restaurant,2480.0,3,3,4.0,5.0,1.0,2.0,3.0,4.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R473,Campus canteen,535.0,1,1,4.0,5.0,5.0,5.0,3.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R474,Fu Tai rice shop,485.0,0,1,5.0,4.0,5.0,5.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R475,Fu Tai cafe / noodle / small shop,485.0,2,3,4.0,5.0,1.0,2.0,4.0,5.0,自己一個食為主,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R476,Campus canteen,615.0,0,2,5.0,5.0,4.0,4.0,4.0,5.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R477,Fu Tai cafe / noodle / small shop,,3,1,3.0,5.0,4.0,4.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R478,Fu Tai chain fast food,710.0,0,2,4.0,4.0,4.0,4.0,4.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R479,Fu Tai rice shop,565.0,0,1,5.0,4.0,5.0,2.0,5.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R480,Fu Tai cafe / noodle / small shop,1095.0,3,1,4.0,5.0,4.0,4.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R481,Fu Tai chain fast food,780.0,0,2,4.0,3.0,4.0,3.0,4.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R482,Fu Tai chain fast food,275.0,0,3,5.0,4.0,5.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R483,Fu Tai cafe / noodle / small shop,20.0,3,3,3.0,5.0,1.0,2.0,4.0,5.0,自己一個食為主,0,High-budget experience-sensitive,0,Convenience-and-value oriented,-1,Noise
+R484,Fu Tai cafe / noodle / small shop,2000.0,1,3,5.0,4.0,3.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R486,Campus canteen,420.0,1,1,4.0,4.0,5.0,5.0,3.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R487,Fu Tai chain fast food,200.0,2,3,4.0,4.0,4.0,4.0,4.0,3.0,4 人或以上一大班人食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R488,Fu Tai rice shop,525.0,0,1,5.0,5.0,5.0,2.0,5.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R489,Campus canteen,240.0,1,1,3.0,4.0,3.0,4.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R490,Fu Tai rice shop,640.0,0,0,5.0,4.0,5.0,1.0,5.0,2.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R491,Fu Tai rice shop,495.0,0,0,5.0,5.0,4.0,4.0,5.0,4.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R496,Campus restaurant,2375.0,3,3,4.0,5.0,1.0,2.0,3.0,5.0,4 人或以上一大班人食,0,High-budget experience-sensitive,1,High-budget experience-sensitive,2,High-budget experience-sensitive
+R497,Fu Tai chain fast food,595.0,0,1,5.0,4.0,5.0,2.0,5.0,4.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R498,Campus canteen,195.0,3,3,2.0,1.0,2.0,3.0,3.0,2.0,2–3 人小圈子一齊食,2,Budget-constrained low-involvement,2,Budget-constrained low-involvement,1,Budget-constrained low-involvement
+R499,Fu Tai cafe / noodle / small shop,1075.0,3,1,2.0,5.0,5.0,3.0,5.0,5.0,自己一個食為主,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented
+R500,Campus canteen,490.0,0,1,4.0,4.0,5.0,4.0,3.0,3.0,2–3 人小圈子一齊食,1,Convenience-and-value oriented,0,Convenience-and-value oriented,0,Convenience-and-value oriented

@@ -1,0 +1,15 @@
+﻿order_items,venue_group,q10_item_count,response_id,exclusion_reason
+加配小食（如薯條、雞翼、油菜）,Fu Tai,1,R082,Q10 item count is outside the required 2-4 range
+漢堡 / 炸雞 / 西式快餐,Fu Tai,1,R146,Q10 item count is outside the required 2-4 range
+漢堡 / 炸雞 / 西式快餐,Fu Tai,1,R245,Q10 item count is outside the required 2-4 range
+三文治 / 沙律 / 輕食,Fu Tai,1,R285,Q10 item count is outside the required 2-4 range
+中式點心 / 小菜（飲茶）,Fu Tai,1,R288,Q10 item count is outside the required 2-4 range
+兩餸飯 / 三餸飯,Fu Tai,1,R323,Q10 item count is outside the required 2-4 range
+凍飲（加錢轉凍飲 / 汽水 / 咖啡）,Fu Tai,1,R388,Q10 item count is outside the required 2-4 range
+漢堡 / 炸雞 / 西式快餐,Fu Tai,1,R499,Q10 item count is outside the required 2-4 range
+"碟頭飯 / 燒味飯, 湯粉麵 / 米線, 漢堡 / 炸雞 / 西式快餐, 加配小食（如薯條、雞翼、油菜）, 熱飲 / 例湯 / 免費水（唔額外加錢買飲品）",Fu Tai,5,R019,Q10 item count is outside the required 2-4 range
+"碟頭飯 / 燒味飯, 湯粉麵 / 米線, 加配小食（如薯條、雞翼、油菜）, 凍飲（加錢轉凍飲 / 汽水 / 咖啡）, 熱飲 / 例湯 / 免費水（唔額外加錢買飲品）",Fu Tai,5,R031,Q10 item count is outside the required 2-4 range
+"湯粉麵 / 米線, 漢堡 / 炸雞 / 西式快餐, 中式點心 / 小菜（飲茶）, 三文治 / 沙律 / 輕食, 加配小食（如薯條、雞翼、油菜）",Fu Tai,5,R135,Q10 item count is outside the required 2-4 range
+"碟頭飯 / 燒味飯, 湯粉麵 / 米線, 漢堡 / 炸雞 / 西式快餐, 中式點心 / 小菜（飲茶）, 熱飲 / 例湯 / 免費水（唔額外加錢買飲品）",Fu Tai,5,R178,Q10 item count is outside the required 2-4 range
+"兩餸飯 / 三餸飯, 湯粉麵 / 米線, 中式點心 / 小菜（飲茶）, 加配小食（如薯條、雞翼、油菜）, 熱飲 / 例湯 / 免費水（唔額外加錢買飲品）",Fu Tai,5,R189,Q10 item count is outside the required 2-4 range
+"湯粉麵 / 米線, 中式點心 / 小菜（飲茶）, 三文治 / 沙律 / 輕食, 加配小食（如薯條、雞翼、油菜）, 凍飲（加錢轉凍飲 / 汽水 / 咖啡）",Campus,5,R347,Q10 item count is outside the required 2-4 range

@@ -1,0 +1,24 @@
+{
+  "project_title": "Campus Canteen or Fu Tai: Lingnan Dining Choice Data Mining",
+  "course": "CDS3004 Data Mining",
+  "submission_date": "2026-12-06",
+  "public_repository_url": "https://github.com/gudi1718/CDS3004-dining-data-mining",
+  "team_name": "",
+  "members": [
+    {
+      "name": "Wong Ho Cheung",
+      "student_id": "4871584",
+      "contribution": "Agent connection and PowerPoint design"
+    },
+    {
+      "name": "Wong Siu Hong",
+      "student_id": "4300991",
+      "contribution": "Questionnaire and PowerPoint design"
+    },
+    {
+      "name": "Lok Kun To",
+      "student_id": "4676326",
+      "contribution": "PowerPoint design"
+    }
+  ]
+}

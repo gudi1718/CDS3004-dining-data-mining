@@ -1,0 +1,4 @@
+﻿method_a,method_b,adjusted_rand_index,normalized_mutual_info,noise_handling
+K-Means,Ward,0.9670004401348371,0.935156850980242,All rows assigned
+K-Means,DBSCAN,0.7490215318301892,0.6899208202393134,DBSCAN noise treated as a separate label
+Ward,DBSCAN,0.7381819294507199,0.7042261405994555,DBSCAN noise treated as a separate label

@@ -1,0 +1,61 @@
+﻿response_id,source_data_row,field,issue_type,current_value,decision
+R007,7,year_of_study,missing_required,,Exclude
+R033,33,crowd_transfer,invalid_ordinal,Sometimes,Exclude
+R037,37,crowd_transfer,missing_required,,Exclude
+R068,68,importance_convenience,invalid_likert,0,Exclude
+R077,77,crowd_transfer,missing_required,,Exclude
+R102,102,importance_taste,invalid_likert,,Exclude
+R109,109,meal_spend_hkd,iqr_outlier; negative_numeric,-33,Exclude
+R134,134,weekly_budget_hkd,invalid_numeric,,Exclude
+R137,137,residence,invalid_category,Staying near campus,Exclude
+R157,157,residence,missing_required,,Exclude
+R163,163,dining_company,invalid_category,Usually with classmates,Exclude
+R175,175,weekly_budget_hkd,negative_numeric,-49,Exclude
+R184,184,importance_price,invalid_likert,6,Exclude
+R206,206,crowd_transfer,missing_required,,Exclude
+R211,211,crowd_transfer,missing_required,,Exclude
+R220,220,year_of_study,missing_required,,Exclude
+R276,276,year_of_study,missing_required,,Exclude
+R296,296,importance_speed,invalid_likert,5.5,Exclude
+R313,313,walk_queue_tolerance,missing_required,,Exclude
+R356,356,meal_spend_hkd,iqr_outlier; negative_numeric,-47,Exclude
+R357,357,meal_spend_hkd,invalid_numeric,,Exclude
+R361,361,main_venue,invalid_category,Some restaurant,Exclude
+R374,374,dining_company,missing_required,,Exclude
+R392,392,weekly_budget_hkd,invalid_numeric,unknown,Exclude
+R415,415,crowd_transfer,missing_required,,Exclude
+R426,426,dining_company,missing_required,,Exclude
+R437,437,crowd_transfer,missing_required,,Exclude
+R441,441,importance_variety,invalid_likert,,Exclude
+R452,452,satisfaction_futai,invalid_likert,6,Exclude
+R455,455,meal_spend_hkd,iqr_outlier; negative_numeric,-20,Exclude
+R457,457,weekly_budget_hkd,invalid_numeric,HK$50,Exclude
+R458,458,walk_queue_tolerance,invalid_ordinal,About 15 minutes,Exclude
+R459,459,importance_price,invalid_likert,,Exclude
+R463,463,weekly_budget_hkd,invalid_numeric,forty-five,Exclude
+R485,485,meal_periods,missing_required,,Exclude
+R492,492,importance_speed,invalid_likert,5.5,Exclude
+R493,493,residence,missing_required,,Exclude
+R494,494,main_venue,invalid_category,Some restaurant,Exclude
+R495,495,walk_queue_tolerance,missing_required,,Exclude
+R501,501,record_level,duplicate_answers,,Exclude
+R502,502,record_level,duplicate_answers,,Exclude
+R503,503,record_level,duplicate_answers,,Exclude
+R504,504,record_level,duplicate_answers,,Exclude
+R505,505,record_level,duplicate_answers,,Exclude
+R505,505,meal_periods,missing_required,,Exclude
+R506,506,record_level,duplicate_answers,,Exclude
+R507,507,record_level,duplicate_answers,,Exclude
+R507,507,importance_variety,invalid_likert,,Exclude
+R508,508,record_level,duplicate_answers,,Exclude
+R509,509,record_level,duplicate_answers,,Exclude
+R510,510,record_level,duplicate_answers,,Exclude
+R511,511,record_level,duplicate_answers,,Exclude
+R512,512,record_level,duplicate_answers,,Exclude
+R513,513,record_level,duplicate_answers,,Exclude
+R513,513,crowd_transfer,missing_required,,Exclude
+R514,514,record_level,duplicate_answers,,Exclude
+R515,515,record_level,duplicate_answers,,Exclude
+R516,516,record_level,duplicate_answers,,Exclude
+R517,517,record_level,duplicate_answers,,Exclude
+R518,518,record_level,duplicate_answers,,Exclude

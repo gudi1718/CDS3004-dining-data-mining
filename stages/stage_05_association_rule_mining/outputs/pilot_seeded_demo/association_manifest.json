@@ -1,0 +1,103 @@
+{
+  "dataset_label": "pilot-seeded synthetic simulation",
+  "synthetic": true,
+  "real_data_used": false,
+  "input_file": "stages/stage_01_data_quality_preprocessing/outputs/pilot_seeded_demo/SYNTHETIC_500_analysis_ready.csv",
+  "input_sha256": "b3197f793e761d8991cee09cfe6dd620e6fa2430527bbad9e9b335325ff0131d",
+  "source_rows": 461,
+  "transaction_counts": {
+    "decision_context_to_venue": 461,
+    "meal_and_order_combination": 461,
+    "q10_order_to_venue": 447
+  },
+  "algorithm": "custom Apriori level-wise candidate generation",
+  "seed_reference": 5005,
+  "thresholds": {
+    "min_support": 0.03,
+    "min_support_count": 14,
+    "min_confidence": 0.6,
+    "min_lift": 1.1,
+    "max_itemset_size": 3
+  },
+  "threshold_sensitivity": {
+    "min_support_grid": [
+      0.02,
+      0.03,
+      0.05,
+      0.1
+    ],
+    "min_confidence_grid": [
+      0.6,
+      0.7,
+      0.8
+    ],
+    "selected_nonredundant_rules": 279
+  },
+  "frequent_itemsets": {
+    "decision_context_to_venue": 5101,
+    "meal_and_order_combination": 278,
+    "q10_order_to_venue": 128
+  },
+  "rules": {
+    "decision_context_to_venue": 343,
+    "meal_and_order_combination": 81,
+    "q10_order_to_venue": 22,
+    "q10_venue_to_order": 4,
+    "total": 446
+  },
+  "nonredundant_rules": {
+    "decision_context_to_venue": 279,
+    "meal_and_order_combination": 79,
+    "q10_order_to_venue": 17
+  },
+  "consequent_baseline": {
+    "venue=Campus": 0.3036876355748373,
+    "venue=Fu_Tai": 0.6963123644251626
+  },
+  "q10_data_boundary": {
+    "valid_transactions": 447,
+    "excluded_transactions": 14,
+    "required_q10_item_count": [
+      2,
+      4
+    ],
+    "exclusion_file": "q10_excluded_rows.csv"
+  },
+  "q10_itemset_summary": {
+    "two_itemsets": 16,
+    "three_itemsets": 41,
+    "nonredundant_single_food_rules": 2,
+    "nonredundant_food_pair_rules": 15,
+    "positive_increment_pairs": 13
+  },
+  "q10_threshold_sensitivity": {
+    "min_support_grid": [
+      0.03,
+      0.05,
+      0.1
+    ],
+    "min_confidence_grid": [
+      0.6,
+      0.7,
+      0.8
+    ],
+    "selected_nonredundant_rules": 17
+  },
+  "feature_policy": {
+    "venue_antecedent_excludes": [
+      "order_*",
+      "satisfaction_*",
+      "meal_spend_*",
+      "comment",
+      "identifiers",
+      "timestamps"
+    ],
+    "dining_view_excludes": [
+      "venue_group",
+      "venue-derived fields"
+    ],
+    "q10_view": "Q10 food/drink item flags plus venue_group only"
+  },
+  "generated_at_utc": "2026-11-18T07:13:22.570489+00:00",
+  "warning": "Descriptive synthetic association rules; not causal, not observed student opinion, and not population evidence."
+}

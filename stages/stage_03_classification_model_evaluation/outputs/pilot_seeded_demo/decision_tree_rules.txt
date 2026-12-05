@@ -1,0 +1,34 @@
+|--- bool__order_western_fast_food <= 0.50
+|   |--- cat__dining_company_自己一個食為主 <= 0.50
+|   |   |--- num__importance_price <= 4.50
+|   |   |   |--- num__weekly_budget_hkd <= 542.50
+|   |   |   |   |--- weights: [97.19, 0.72] class: 0
+|   |   |   |--- num__weekly_budget_hkd >  542.50
+|   |   |   |   |--- weights: [44.48, 4.31] class: 0
+|   |   |--- num__importance_price >  4.50
+|   |   |   |--- num__importance_speed <= 3.50
+|   |   |   |   |--- weights: [3.29, 19.38] class: 1
+|   |   |   |--- num__importance_speed >  3.50
+|   |   |   |   |--- weights: [29.65, 1.44] class: 0
+|   |--- cat__dining_company_自己一個食為主 >  0.50
+|   |   |--- bool__order_dim_sum <= 0.50
+|   |   |   |--- num__importance_variety <= 3.50
+|   |   |   |   |--- weights: [1.65, 1.44] class: 0
+|   |   |   |--- num__importance_variety >  3.50
+|   |   |   |   |--- weights: [0.00, 40.20] class: 1
+|   |   |--- bool__order_dim_sum >  0.50
+|   |   |   |--- bool__meal_lunch_peak <= 0.50
+|   |   |   |   |--- weights: [0.00, 1.44] class: 1
+|   |   |   |--- bool__meal_lunch_peak >  0.50
+|   |   |   |   |--- weights: [4.94, 0.00] class: 0
+|--- bool__order_western_fast_food >  0.50
+|   |--- bool__order_rice_plate <= 0.50
+|   |   |--- weights: [0.00, 87.58] class: 1
+|   |--- bool__order_rice_plate >  0.50
+|   |   |--- num__walk_queue_score <= 0.50
+|   |   |   |--- num__importance_price <= 4.50
+|   |   |   |   |--- weights: [3.29, 0.72] class: 0
+|   |   |   |--- num__importance_price >  4.50
+|   |   |   |   |--- weights: [0.00, 3.59] class: 1
+|   |   |--- num__walk_queue_score >  0.50
+|   |   |   |--- weights: [0.00, 23.69] class: 1

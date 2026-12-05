@@ -1,0 +1,16 @@
+{
+  "dataset": "SYNTHETIC_PILOT_SEEDED_500_messy_raw.csv",
+  "synthetic": true,
+  "pilot_seeded": true,
+  "method": "Controlled perturbation of 17 real pilot response patterns",
+  "real_pilot_seed_responses": 17,
+  "synthetic_base_cases": 500,
+  "raw_exported_rows_after_injected_duplicates": 518,
+  "questionnaire_columns": 20,
+  "random_seed": 20261115,
+  "warning": "Synthetic cases are not real students. The 17 pilot responses are used as seeds, not multiplied into statistically valid observations.",
+  "ground_truth_file": "INTERNAL_pilot_seeded_ground_truth_500.csv",
+  "issue_log_file": "INTERNAL_pilot_seeded_injected_issues.csv",
+  "calibration_report": "pilot_seed_calibration.md",
+  "generated_at_utc": "2026-11-15T11:04:30.074045+00:00"
+}

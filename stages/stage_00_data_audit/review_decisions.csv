@@ -1,0 +1,6 @@
+response_id,source_data_row,question,field,current_value,issue_type,recommended_action,decision,corrected_value,reviewer,decision_date,notes
+R001,1,Q3,weekly_budget_hkd,0,Logical inconsistency,Confirm meaning; use missing or corrected value if needed,,,,,
+R003,3,Q10,order_items,"凍飲（加錢轉凍飲 / 汽水 / 咖啡）",Instruction mismatch,Confirm omitted selections; otherwise retain as single-item response,,,,,
+R010,10,Q6,meal_spend_hkd,100,Statistical outlier,Keep unless verified incorrect,,,,,
+R012,12,Q3,weekly_budget_hkd,2500,Statistical outlier,Keep unless verified incorrect,,,,,
+R012,12,Q6,meal_spend_hkd,200,Statistical outlier,Keep unless verified incorrect,,,,,

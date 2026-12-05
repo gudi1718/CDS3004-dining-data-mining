@@ -1,0 +1,18 @@
+﻿section,label,count,action
+flow,Raw exported rows,518,Starting set
+flow,Duplicate exports removed,18,Removed
+flow,Unique simulated cases,500,After duplicate removal
+flow,Structurally invalid base cases removed,39,Removed
+flow,Analysis-ready records,461,Retained
+exclusion_reason,Missing required answer,16,Removed base case
+exclusion_reason,Invalid Likert value,8,Removed base case
+exclusion_reason,Invalid numeric value,5,Removed base case
+exclusion_reason,Negative numeric value,4,Removed base case
+exclusion_reason,Invalid category label,4,Removed base case
+exclusion_reason,Invalid ordinal label,2,Removed base case
+retained_issue,Zero budgets set missing,8,Rows retained
+retained_issue,Q10 item-count mismatches,14,Rows retained
+retained_issue,Spend greater than weekly budget,10,Rows retained
+retained_issue,Duplicate timestamps,6,Rows retained
+retained_issue,Plausible extreme values,14,Rows retained
+quality_check,Planted defects detected,95,of 95
