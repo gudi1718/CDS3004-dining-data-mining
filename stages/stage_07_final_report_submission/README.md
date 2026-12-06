@@ -16,6 +16,7 @@ statement, PDF-only report, and one checked submission ZIP.
 
 ```powershell
 python stages\stage_07_final_report_submission\scripts\export_agent_trajectories.py
+python stages\stage_07_final_report_submission\scripts\render_agent_chat_screenshots.py
 python stages\stage_07_final_report_submission\scripts\build_project_report.py
 python stages\stage_07_final_report_submission\scripts\build_submission.py
 ```
@@ -24,6 +25,7 @@ The builder writes:
 
 - `outputs/CDS3004_Project_Report.pdf`
 - `outputs/agent_trajectories/`
+- `outputs/agent_trajectories/screenshots/`
 - `outputs/submission_staging/`
 - `outputs/CDS3004_Group_Project_Submission_DRAFT.zip` while inputs are incomplete
 - `outputs/CDS3004_Group_Project_Submission.zip` once all required inputs are complete

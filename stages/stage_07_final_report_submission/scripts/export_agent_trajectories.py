@@ -14,6 +14,8 @@ from pathlib import Path
 
 import zstandard
 
+from manual_thread_data import DFDC_EVENTS, DFDC_THREAD_ID
+
 
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
 OUTPUT_DIR = PROJECT_ROOT / "stages" / "stage_07_final_report_submission" / "outputs" / "agent_trajectories"
@@ -37,6 +39,12 @@ THREADS = [
         "slug": "03_classification_clustering",
         "title": "Classification and clustering",
         "scope": "Model construction, evaluation, clustering, and interpretation",
+    },
+    {
+        "id": "01a1dfdc-1db1-72e1-96f1-bc3e5e3561fd",
+        "slug": "03b_data_mining_3_2",
+        "title": "Data mining 3 (2)",
+        "scope": "Clustering evaluation, elbow method, and PCA scatter figures",
     },
     {
         "id": "01a1dfe0-15f2-7a91-af98-28f0126b147e",
@@ -184,6 +192,9 @@ def export_thread(thread: dict) -> Path | None:
             arguments = payload.get("arguments", "")
             events.append((timestamp, "Tool action", action_summary(name, arguments)))
 
+    if not events and thread["id"] == DFDC_THREAD_ID:
+        events = [(item["timestamp"], item["role"], item["content"]) for item in DFDC_EVENTS]
+
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     output_path = OUTPUT_DIR / f"{thread['slug']}.md"
     lines = [
@@ -233,6 +244,17 @@ def write_index(paths: list[Path]) -> None:
     ]
     for thread, path in zip(THREADS, paths):
         lines.append(f"| [{path.stem}]({path.name}) | {thread['scope']} |")
+    screenshots_dir = OUTPUT_DIR / "screenshots"
+    if screenshots_dir.exists():
+        lines.extend(
+            [
+                "",
+                "## Conversation screenshots",
+                "",
+                "Selected original exchanges are also available as submission-ready PNG images.",
+                "See [screenshots/README.md](screenshots/README.md).",
+            ]
+        )
     lines.extend(
         [
             "",

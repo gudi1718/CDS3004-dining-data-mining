@@ -897,12 +897,13 @@ def report_story(manifests: dict) -> list:
             Spacer(1, 4 * mm),
             subsection("10.2 Agent-use evidence"),
             p(
-                "Nine cleaned Codex trajectories are included with the submission. They preserve "
+                "Ten cleaned Codex trajectories are included with the submission. They preserve "
                 "user-visible prompts, assistant messages, and compact tool actions while excluding "
                 "hidden reasoning, system/developer instructions, raw tool output, and detected "
                 "credential patterns. The trajectories document assistance with code, analysis, "
                 "figures, and report preparation. Human review remains necessary for all claims and "
-                "team-specific attribution.",
+                "team-specific attribution. Six representative original exchanges are also provided "
+                "as PNG conversation screenshots.",
             ),
             PageBreak(),
             section("11. Team contributions"),
@@ -959,6 +960,7 @@ def report_story(manifests: dict) -> list:
         ["Project code snapshot", "CDS3004_dining_project/"],
         ["This project report", "CDS3004_Project_Report.pdf"],
         ["Clean agent trajectories and index", "agent_trajectories/"],
+        ["Conversation screenshots", "agent_trajectories/screenshots/"],
         ["Contribution statement", "Section 11 of this report and CONTRIBUTIONS.md"],
         ["Submission checklist", "SUBMISSION_CHECKLIST.md"],
     ]
