@@ -92,6 +92,17 @@ def main() -> None:
         )
         if trajectory_count < 5:
             errors.append(f"Only {trajectory_count} trajectory files were found.")
+        screenshot_count = len(
+            [
+                name
+                for name in names
+                if name.startswith("agent_trajectories/screenshots/")
+                and name.endswith(".png")
+                and not name.endswith("00_contact_sheet.png")
+            ]
+        )
+        if screenshot_count < 6:
+            errors.append(f"Only {screenshot_count} conversation screenshots were found.")
 
         code_tests = [
             name
@@ -108,6 +119,7 @@ def main() -> None:
     print(f"ZIP: {zip_path}")
     print(f"Files: {len(names)}")
     print(f"Trajectory files: {trajectory_count}")
+    print(f"Conversation screenshots: {screenshot_count}")
     print(f"Test modules: {len(code_tests)}")
     print(f"Errors: {len(errors)}")
     for error in errors:
